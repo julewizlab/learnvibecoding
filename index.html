@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小白也能做网页 — 0 基础 AI 编程入门教程</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    /* ===== 目录页专属样式 ===== */
+    body {
+      background: linear-gradient(180deg, #fff 0%, #faf9f6 100%);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 5rem 1rem 3rem;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .hero .badge {
+      display: inline-block;
+      background: #fff3e8;
+      color: #ff6b35;
+      padding: 0.4rem 1.2rem;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      line-height: 1.3;
+      font-weight: 800;
+      color: #1a1a1a;
+      margin-bottom: 1.2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 .highlight {
+      background: linear-gradient(180deg, transparent 65%, #ffe9b8 65%);
+      padding: 0 0.2rem;
+    }
+
+    .hero .lead {
+      font-size: 1.2rem;
+      color: #555;
+      line-height: 1.7;
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .hero .target {
+      font-size: 1rem;
+      color: #888;
+      margin-top: 1.5rem;
+      padding: 1rem 1.5rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+      max-width: 540px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero .target strong {
+      color: #ff6b35;
+    }
+
+    /* 起步按钮 */
+    .start-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+      color: white !important;
+      padding: 1rem 2.5rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      box-shadow: 0 6px 20px rgba(255, 107, 53, 0.3);
+      transition: all 0.2s ease;
+      margin-top: 2rem;
+    }
+
+    .start-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(255, 107, 53, 0.4);
+    }
+
+    /* 章节卡片网格 */
+    .chapter-grid {
+      max-width: 880px;
+      margin: 4rem auto 2rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 720px) {
+      .chapter-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .hero {
+        padding: 3rem 1rem 2rem;
+      }
+    }
+
+    .chapter-card {
+      background: white;
+      border-radius: 14px;
+      padding: 1.5rem 1.6rem;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid #eee;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .chapter-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 4px;
+      height: 0%;
+      background: linear-gradient(180deg, #ff6b35, #f7c948);
+      transition: height 0.3s ease;
+    }
+
+    .chapter-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+      border-color: #ffd5be;
+    }
+
+    .chapter-card:hover::before {
+      height: 100%;
+    }
+
+    .chapter-card .card-num {
+      font-size: 0.85rem;
+      color: #ff6b35;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.4rem;
+    }
+
+    .chapter-card .card-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+
+    .chapter-card .card-desc {
+      font-size: 0.95rem;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+
+    .chapter-card .card-meta {
+      font-size: 0.8rem;
+      color: #999;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      padding-top: 0.75rem;
+      border-top: 1px dashed #eee;
+    }
+
+    .chapter-card .card-meta span {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    /* 结语区域 */
+    .epilogue {
+      max-width: 760px;
+      margin: 4rem auto;
+      padding: 0 1.25rem;
+      text-align: center;
+    }
+
+    .epilogue h2 {
+      border: none;
+      display: block;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    .epilogue p {
+      color: #666;
+      font-size: 1.05rem;
+      line-height: 1.8;
+      max-width: 560px;
+      margin: 1rem auto;
+    }
+
+    /* 整体的页脚 */
+    .site-footer {
+      text-align: center;
+      padding: 3rem 1.25rem 4rem;
+      color: #999;
+      font-size: 0.9rem;
+      border-top: 1px solid #eee;
+      margin-top: 3rem;
+    }
+
+    .site-footer p {
+      margin: 0.5rem 0;
+    }
+
+    .site-footer .heart {
+      color: #ff6b35;
+    }
+
+    /* 适合谁不适合谁的对比 */
+    .audience {
+      max-width: 760px;
+      margin: 3rem auto;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (max-width: 600px) {
+      .audience {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .audience-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid #eee;
+    }
+
+    .audience-card.yes {
+      border-left: 4px solid #10b981;
+    }
+
+    .audience-card.no {
+      border-left: 4px solid #ef4444;
+    }
+
+    .audience-card h3 {
+      margin-top: 0;
+      font-size: 1.1rem;
+    }
+
+    .audience-card.yes h3 {
+      color: #064e3b;
+    }
+
+    .audience-card.no h3 {
+      color: #7f1d1d;
+    }
+
+    .audience-card ul {
+      margin: 0.5rem 0 0 1.2rem;
+      font-size: 0.95rem;
+    }
+
+    .audience-card li {
+      margin: 0.4rem 0;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ 主标题区 ============ -->
+  <section class="hero">
+    <span class="badge">📘 入门教程 · 第一阶段</span>
+    <h1>小白也能做网页<br><span class="highlight">用 AI 做出第一个网页</span></h1>
+    <p class="lead">
+      6 章教程，2 小时左右，不用写一行代码。<br>
+      跟着 AI 一步一步，做出一个真正<strong>能在浏览器打开</strong>的个人主页。
+    </p>
+    <div class="target">
+      👋 这套教程是为<strong>完全没碰过编程</strong>的人写的<br>
+      <span style="font-size:0.95rem; color:#aaa;">英语不好、没装过开发软件、看到代码就头疼？没问题。</span>
+    </div>
+    <a href="第0章-开始之前.html" class="start-btn">从第 0 章开始 →</a>
+  </section>
+
+  <!-- ============ 章节卡片网格 ============ -->
+  <section class="chapter-grid">
+
+    <a href="第0章-开始之前.html" class="chapter-card">
+      <div class="card-num">CHAPTER 00</div>
+      <div class="card-title">开始之前</div>
+      <div class="card-desc">了解这套教程能让你做什么、不教什么、需要准备什么。</div>
+      <div class="card-meta">
+        <span>⏱️ 5 分钟</span>
+        <span>🎯 ★☆☆☆☆</span>
+      </div>
+    </a>
+
+    <a href="第1章-装好AI搭子.html" class="chapter-card">
+      <div class="card-num">CHAPTER 01</div>
+      <div class="card-title">装好你的 AI 搭子</div>
+      <div class="card-desc">下载 Cursor，换中文界面，注册账号，跟 AI 说第一句话。</div>
+      <div class="card-meta">
+        <span>⏱️ 20 分钟</span>
+        <span>🎯 ★★☆☆☆</span>
+      </div>
+    </a>
+
+    <a href="第2章-做出第一个网页.html" class="chapter-card">
+      <div class="card-num">CHAPTER 02</div>
+      <div class="card-title">做出第一个网页</div>
+      <div class="card-desc">让 AI 给你做出第一个真正能打开的网页。极简但完整。</div>
+      <div class="card-meta">
+        <span>⏱️ 25 分钟</span>
+        <span>🎯 ★★☆☆☆</span>
+      </div>
+    </a>
+
+    <a href="第3章-看懂报错.html" class="chapter-card">
+      <div class="card-num">CHAPTER 03</div>
+      <div class="card-title">看懂"红字"</div>
+      <div class="card-desc">遇到英文报错怎么办？学会"万能话术"，让 AI 帮你解决一切。</div>
+      <div class="card-meta">
+        <span>⏱️ 15 分钟</span>
+        <span>🎯 ★★☆☆☆</span>
+      </div>
+    </a>
+
+    <a href="第4章-让网页更像样.html" class="chapter-card">
+      <div class="card-num">CHAPTER 04</div>
+      <div class="card-title">让网页变得更像样</div>
+      <div class="card-desc">从简陋升级到真正能拿出去的个人主页：头像、卡片、联系方式。</div>
+      <div class="card-meta">
+        <span>⏱️ 30 分钟</span>
+        <span>🎯 ★★★☆☆</span>
+      </div>
+    </a>
+
+    <a href="第5章-发布网页.html" class="chapter-card">
+      <div class="card-num">CHAPTER 05</div>
+      <div class="card-title">把网页发给朋友看</div>
+      <div class="card-desc">3 种方式分享你的成果——发文件、发截图、或上传到网上。</div>
+      <div class="card-meta">
+        <span>⏱️ 15 分钟</span>
+        <span>🎯 ★★☆☆☆</span>
+      </div>
+    </a>
+
+    <a href="第6章-接下来.html" class="chapter-card" style="grid-column: 1 / -1; background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%); border-color: #fde68a;">
+      <div class="card-num">CHAPTER 06 · 收尾</div>
+      <div class="card-title">接下来你能做什么</div>
+      <div class="card-desc">5 个可以马上动手的下一个项目，加上一些经验之谈，帮你把这份新能力用起来。</div>
+      <div class="card-meta">
+        <span>⏱️ 5 分钟</span>
+        <span>🌱 一个新开始</span>
+      </div>
+    </a>
+
+  </section>
+
+  <!-- ============ 适合谁/不适合谁 ============ -->
+  <section class="audience">
+    <div class="audience-card yes">
+      <h3>✅ 适合你的情况</h3>
+      <ul>
+        <li>从来没写过代码</li>
+        <li>英语水平一般，看到英文界面就头大</li>
+        <li>对 AI 编程好奇，想试试</li>
+        <li>想做一个属于自己的网页 / 数字名片</li>
+        <li>非计算机专业，但希望"会一点"</li>
+      </ul>
+    </div>
+    <div class="audience-card no">
+      <h3>❌ 不太适合你的情况</h3>
+      <ul>
+        <li>你已经能熟练写 HTML/CSS/JS</li>
+        <li>你想学复杂的后端、数据库</li>
+        <li>你想做能赚钱的商业网站</li>
+        <li>你追求"一行行理解每段代码"</li>
+        <li>你拒绝使用 AI 工具</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 结语 ============ -->
+  <section class="epilogue">
+    <h2>这是一种新的学习方式</h2>
+    <p>
+      过去做网页要先学几个月 HTML、CSS、JavaScript。<br>
+      <strong>现在不一样了</strong>——你可以直接做出东西，<em>边做边懂</em>。
+    </p>
+    <p>
+      这套教程不会让你变成程序员，但它会让你掌握<br>
+      <strong>2025 年最有价值的一项技能</strong>：<em>用语言驱动 AI 帮你做事</em>。
+    </p>
+    <a href="第0章-开始之前.html" class="start-btn">现在就开始 →</a>
+  </section>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <p>📘 小白也能做网页 · 第一阶段教程</p>
+    <p>用 <span class="heart">❤️</span> 为零基础的你制作</p>
+  </footer>
+
+</body>
+</html>

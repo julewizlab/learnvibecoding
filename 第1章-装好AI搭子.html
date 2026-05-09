@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 1 章 · 装好你的 AI 搭子 — 小白也能做网页</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- 顶部进度条 -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- 顶部导航 -->
+  <nav class="top-nav">
+    <span class="series-title">📘 小白也能做网页</span>
+    <span class="chapter-tag">第 1 章</span>
+  </nav>
+
+  <main class="container">
+
+    <!-- 章节封面 -->
+    <header class="cover">
+      <span class="chapter-num">CHAPTER 01</span>
+      <h1>装好你的 AI 搭子</h1>
+      <p class="subtitle">这一章我们要装一个软件叫 <strong>Cursor</strong>，它就是接下来一直陪着你做网页的"AI 搭子"。装完它，你就拥有了一个 24 小时随叫随到的程序员朋友。</p>
+      <div class="meta">
+        <span class="meta-item">⏱️ 预计 20 分钟</span>
+        <span class="meta-item">🎯 难度 ★★☆☆☆</span>
+        <span class="meta-item">📦 需要下载约 200MB</span>
+      </div>
+    </header>
+
+    <!-- ============ 这一章你要做的 4 件事 ============ -->
+    <h2>这一章你要做的 4 件事</h2>
+
+    <ol>
+      <li>📥 下载并安装 Cursor</li>
+      <li>🌏 把界面换成中文</li>
+      <li>🔐 注册一个账号并登录</li>
+      <li>👋 跟 AI 说第一句话</li>
+    </ol>
+
+    <p>每一步都有截图，照着做就行。<em>不要跳步骤</em>。</p>
+
+    <div class="callout info">
+      <div class="callout-title">📌 关于 Cursor 是什么</div>
+      <p>简单说，Cursor 是一个<strong>带 AI 助手的写代码软件</strong>。把它想象成"<strong>带翻译官的 Word 文档</strong>"——你写中文需求，它帮你写出代码；代码出问题，它帮你看。</p>
+      <p>Cursor 是国外团队做的，但<strong>支持中文界面、支持中文对话</strong>。免费版完全够你做完整套教程。</p>
+    </div>
+
+    <!-- ============ 步骤 1：下载安装 ============ -->
+    <h2>第 1 步：下载 Cursor</h2>
+
+    <div class="step">
+      <span class="step-num">1.1</span>
+      <h4>打开 Cursor 官方网站</h4>
+      <p>用你电脑上的浏览器（推荐 Chrome 或 Edge），打开这个网址：</p>
+      <div class="prompt-box" style="border-left-color:#10b981;">
+cursor.com
+      </div>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 一定要认准这个网址</div>
+        <p>网上有很多假冒的 Cursor 网站。<strong>请直接复制 cursor.com 这 10 个字符</strong>，不要去百度搜索"Cursor 下载"，因为搜索结果第一名经常是假的。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">1.2</span>
+      <h4>点击"Download"按钮</h4>
+      <p>页面打开后，你会看到一个大大的"Download"（下载）按钮。<strong>网站会自动识别你的电脑系统</strong>（Windows 或 Mac），所以你不用选。</p>
+      <p>直接点这个按钮就行。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 1-01 ]</div>
+        <div class="desc">cursor.com 首页，红框圈出"Download"按钮的位置</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">1.3</span>
+      <h4>等下载完成</h4>
+      <p>文件大约 200MB，根据你的网速，可能需要 1~5 分钟。<strong>下载过程中不要关闭浏览器</strong>。</p>
+      <p>下载完成后，文件会出现在你电脑的"<strong>下载</strong>"文件夹里。文件名长这样：</p>
+      <ul>
+        <li>Mac 用户：<span class="term"><span class="en">Cursor-darwin-xxx.dmg</span></span></li>
+        <li>Windows 用户：<span class="term"><span class="en">Cursor Setup xxx.exe</span></span></li>
+      </ul>
+      <p>（其中 <strong>xxx</strong> 是版本号，每个人看到的可能不同，这是正常的）</p>
+    </div>
+
+    <!-- ============ 步骤 2：安装 ============ -->
+    <h2>第 2 步：安装 Cursor</h2>
+
+    <p>下面分两条路：<strong>Mac 用户看 A，Windows 用户看 B</strong>。看你自己的就行。</p>
+
+    <h3>🍎 A 路：Mac 用户</h3>
+
+    <div class="step">
+      <span class="step-num">A.1</span>
+      <h4>双击下载的 .dmg 文件</h4>
+      <p>打开"下载"文件夹，找到刚才下载的 <span class="term"><span class="en">Cursor-darwin-xxx.dmg</span></span>，<strong>双击它</strong>。</p>
+      <p>会弹出一个窗口，里面有 Cursor 的图标。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 1-02 ]</div>
+        <div class="desc">Mac 下双击 dmg 后弹出的安装窗口，左边是 Cursor 图标，右边是 Applications 文件夹</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">A.2</span>
+      <h4>把 Cursor 图标拖到右边的 Applications 文件夹</h4>
+      <p>用鼠标按住 Cursor 图标，<strong>拖到右边的 Applications 文件夹上</strong>，松手。</p>
+      <p>这一步等几秒钟就完成了。这就是 Mac 上"安装软件"的标准动作。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">A.3</span>
+      <h4>打开 Cursor</h4>
+      <p>打开"<strong>访达</strong>"（Finder）→ 左边栏点"<strong>应用程序</strong>"（Applications）→ 找到 Cursor 图标 → <strong>双击</strong>。</p>
+      <p>第一次打开时，Mac 会弹出一个提示，问"打开此 App 来自互联网，确定要打开吗？"——<strong>点"打开"</strong>。</p>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 如果提示"无法打开，因为来自身份不明的开发者"</div>
+        <p>不要慌。打开"<strong>系统设置</strong>"→ "<strong>隐私与安全性</strong>"→ 滚动到底部，会看到一句"<strong>已阻止 Cursor 的使用</strong>"，点旁边的"<strong>仍要打开</strong>"按钮就行。</p>
+      </div>
+    </div>
+
+    <h3>🪟 B 路：Windows 用户</h3>
+
+    <div class="step">
+      <span class="step-num">B.1</span>
+      <h4>双击下载的 .exe 文件</h4>
+      <p>打开"下载"文件夹，找到 <span class="term"><span class="en">Cursor Setup xxx.exe</span></span>，<strong>双击它</strong>。</p>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 如果系统弹出"用户账户控制"提示</div>
+        <p>就是那种问你"是否允许此应用对你的设备进行更改？"的窗口——<strong>点"是"</strong>。这是正常的。</p>
+      </div>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 如果 Windows Defender 报警"已保护你的电脑"</div>
+        <p>不要点"不运行"。点窗口里小小的"<strong>更多信息</strong>"几个字 → 然后会出现"<strong>仍要运行</strong>"按钮 → 点它。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">B.2</span>
+      <h4>等待安装完成</h4>
+      <p>Windows 上 Cursor 的安装<strong>不会问你任何问题</strong>，自动装完，自动打开。整个过程大约 30 秒。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 1-03 ]</div>
+        <div class="desc">Windows 下 Cursor 安装中的进度窗口</div>
+      </div>
+    </div>
+
+    <!-- ============ 步骤 3：第一次打开看到什么 ============ -->
+    <h2>第 3 步：第一次打开 Cursor</h2>
+
+    <p>装好之后，Cursor 会自动打开（如果没自动打开，从应用列表里找到它双击）。第一次打开你会看到一个<strong>欢迎页面</strong>。</p>
+
+    <div class="screenshot-placeholder">
+      <div class="icon">🖼️</div>
+      <div class="label">[ 截图位 · 1-04 ]</div>
+      <div class="desc">Cursor 第一次打开的欢迎/设置页面，全英文界面</div>
+    </div>
+
+    <p>这个页面是英文的，看不懂没关系。<strong>所有问题先一路点 Continue（继续）就行</strong>。</p>
+
+    <p>它可能问你这些问题，照下面的选就行：</p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>它问什么（英文）</th>
+          <th>什么意思</th>
+          <th>怎么选</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Keyboard Shortcuts</td>
+          <td>选快捷键习惯</td>
+          <td>选 <strong>Default (VS Code)</strong></td>
+        </tr>
+        <tr>
+          <td>Language for AI</td>
+          <td>跟 AI 用什么语言</td>
+          <td>输入 <strong>Chinese</strong> 或 <strong>中文</strong></td>
+        </tr>
+        <tr>
+          <td>Codebase-wide</td>
+          <td>是否启用某些功能</td>
+          <td>保持默认即可</td>
+        </tr>
+        <tr>
+          <td>Add Terminal Command</td>
+          <td>是否在终端里也能用</td>
+          <td>可以跳过（点 Skip）</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout tip">
+      <div class="callout-title">💡 看到不认识的英文按钮怎么办</div>
+      <p>记住一个万能法则：<strong>找名字像"继续"的按钮</strong>——Continue（继续）、Next（下一步）、Skip（跳过）、Got it（知道了）。看到这些就点。</p>
+      <p>避开名字像"取消"的——Cancel（取消）、Quit（退出）、Decline（拒绝）。</p>
+    </div>
+
+    <!-- ============ 步骤 4：换成中文界面 ============ -->
+    <h2>第 4 步：把界面换成中文</h2>
+
+    <p>欢迎页走完后，你会进入 Cursor 的<strong>主界面</strong>。这时候整个软件还是英文的。我们先把它改成中文，后面用起来才舒服。</p>
+
+    <div class="screenshot-placeholder">
+      <div class="icon">🖼️</div>
+      <div class="label">[ 截图位 · 1-05 ]</div>
+      <div class="desc">Cursor 主界面，标注左侧的"Extensions（扩展）"图标位置（看起来像 4 个方块）</div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">4.1</span>
+      <h4>点击左边栏的"扩展"图标</h4>
+      <p>看 Cursor 窗口的<strong>最左边一列</strong>，有几个图标竖着排。找到长得像"<strong>4 个方块</strong>"的那个图标，<em>左下角还有一个方块脱离开</em>，点一下。</p>
+      <p>它的英文名叫 <span class="term"><span class="en">Extensions</span></span>（扩展商店），就是给软件装"插件"的地方。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">4.2</span>
+      <h4>在搜索框输入"Chinese"</h4>
+      <p>点击图标后，左边会出现一个搜索框（写着 <span class="term"><span class="en">Search Extensions...</span></span>）。在里面输入：</p>
+      <div class="prompt-box" style="border-left-color:#10b981;">
+Chinese
+      </div>
+      <p>第一个搜索结果就是<strong>中文语言包</strong>，名字是 <span class="term"><span class="en">Chinese (Simplified) (简体中文)</span></span>，作者是 Microsoft。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 1-06 ]</div>
+        <div class="desc">扩展搜索 Chinese 后的结果，第一个就是简体中文包，标注 Install 按钮</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">4.3</span>
+      <h4>点"Install"安装中文包</h4>
+      <p>这一项的右下角有个蓝色的 <span class="term"><span class="en">Install</span></span> 按钮，<strong>点它</strong>。</p>
+      <p>等几秒钟，按钮会变成 <span class="term"><span class="en">Uninstall</span></span>，说明装好了。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">4.4</span>
+      <h4>重启 Cursor</h4>
+      <p>装完之后，<strong>Cursor 右下角会弹出一个小提示</strong>，问你要不要重启来应用语言。点 <span class="term"><span class="en">Change Language and Restart</span></span>（更改语言并重启）。</p>
+      <p>如果没有看到这个提示，就<strong>手动关闭 Cursor，再打开一次</strong>就行。</p>
+    </div>
+
+    <div class="callout success">
+      <div class="callout-title">✅ 成功的样子</div>
+      <p>重新打开 Cursor 后，菜单栏的"File"应该变成"<strong>文件</strong>"，"Edit"变成"<strong>编辑</strong>"。这时候你的 Cursor 就是中文版了。</p>
+    </div>
+
+    <!-- ============ 步骤 5：注册账号 ============ -->
+    <h2>第 5 步：注册一个账号</h2>
+
+    <p>Cursor 的 AI 功能需要登录才能用。注册免费、不用付费，5 分钟搞定。</p>
+
+    <div class="step">
+      <span class="step-num">5.1</span>
+      <h4>点击右上角的"登录"按钮</h4>
+      <p>看 Cursor 窗口<strong>右上角</strong>，有一个齿轮图标 ⚙️ 旁边有个<strong>"登录"</strong>按钮（如果是英文版就是 Sign In）。点它。</p>
+      <p>Cursor 会自动打开你的浏览器，跳转到 Cursor 网站的登录页面。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 1-07 ]</div>
+        <div class="desc">Cursor 右上角的登录按钮位置，红框标注</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">5.2</span>
+      <h4>选择注册方式</h4>
+      <p>登录页面会问你：用什么方式注册？给你 3 个选项：</p>
+      <ul>
+        <li>📧 <strong>用邮箱注册</strong>（推荐给国内用户，最稳）</li>
+        <li>🔵 <strong>用 Google 账号登录</strong>（如果你有 Gmail，但国内访问 Google 不稳）</li>
+        <li>⚫ <strong>用 GitHub 账号登录</strong>（程序员才有，跳过）</li>
+      </ul>
+      <p>👉 推荐<strong>用邮箱注册</strong>。点 <span class="term"><span class="en">Continue with Email</span></span>。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">5.3</span>
+      <h4>填邮箱、设密码、收验证码</h4>
+      <p>过程很简单：</p>
+      <ol>
+        <li>填一个你常用的邮箱（QQ 邮箱、163 邮箱、Outlook 都可以）</li>
+        <li>设置一个密码（至少 8 位，记得记住或写在便签上）</li>
+        <li>去你的邮箱收一个 6 位数字的验证码</li>
+        <li>把验证码填回 Cursor 注册页面</li>
+      </ol>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 验证码邮件没收到？</div>
+        <ul>
+          <li>等 1~2 分钟，有时候邮件会延迟</li>
+          <li>检查"<strong>垃圾邮件</strong>"文件夹，可能被误判了</li>
+          <li>QQ 邮箱有时候会拦截，建议换 163 邮箱或 Outlook</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">5.4</span>
+      <h4>回到 Cursor</h4>
+      <p>注册完成后，浏览器会显示"<strong>登录成功</strong>"或"<strong>You can close this window</strong>"，意思是你可以关闭浏览器了。</p>
+      <p>然后<strong>切回 Cursor 软件</strong>。这时候右上角应该已经显示你的邮箱或头像，说明登录成功了。</p>
+    </div>
+
+    <!-- ============ 步骤 6：跟 AI 说第一句话 ============ -->
+    <h2>第 6 步：跟 AI 说第一句话</h2>
+
+    <p>来到激动人心的时刻——<strong>跟你的 AI 搭子打个招呼</strong>。</p>
+
+    <div class="step">
+      <span class="step-num">6.1</span>
+      <h4>打开 AI 对话窗口</h4>
+      <p>看 Cursor 窗口的<strong>最右边</strong>，有一个对话面板（如果没看到，按键盘的 <span class="term"><span class="en">Ctrl+L</span></span>，Mac 用户按 <span class="term"><span class="en">Cmd+L</span></span>）。</p>
+      <p>这个面板就是你跟 AI 对话的地方。它有一个输入框，输入框上面会显示之前的对话。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 1-08 ]</div>
+        <div class="desc">Cursor 主界面，右边的 AI 对话面板，红框标注输入框位置</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">6.2</span>
+      <h4>复制下面这段话，粘贴到输入框</h4>
+      <div class="prompt-box">
+你好，请用中文回答我。我是一个完全不会写代码的小白，正在学习用 AI 做网页。请告诉我：你能帮我做什么？请用 3 句话简单回答。
+      </div>
+      <p>粘贴完之后，<strong>按 Enter 键</strong>（回车键）发送。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">6.3</span>
+      <h4>看 AI 怎么回答</h4>
+      <p>等几秒钟，AI 会用<strong>中文</strong>给你回答。回答内容大概会是：</p>
+      <p><em>"你好！我可以帮你写代码、做网页、解释错误信息……"</em></p>
+      <p>看到 AI 的回答了吗？<strong>恭喜你！你的 AI 搭子已经上线了。</strong></p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 1-09 ]</div>
+        <div class="desc">AI 用中文回复用户问题的截图</div>
+      </div>
+    </div>
+
+    <div class="callout success">
+      <div class="callout-title">🎉 你已经完成了最难的一步</div>
+      <p>真的。整套教程里，<strong>第 1 章是最容易卡住的一章</strong>。装软件、注册账号、英文界面，每一步都可能让人放弃。</p>
+      <p>但你做到了。从这里开始，后面就是<strong>"动手做网页"的有趣部分</strong>了。</p>
+    </div>
+
+    <!-- ============ 检查点 ============ -->
+    <h2>✅ 检查点：在进入第 2 章之前</h2>
+
+    <p>请确认你已经完成下面 4 件事：</p>
+
+    <ul style="list-style:none; margin-left:0;">
+      <li>☐ Cursor 软件已经装在我的电脑上，能打开</li>
+      <li>☐ 软件界面是中文的（菜单栏显示"文件、编辑、查看"等）</li>
+      <li>☐ 我已经注册并登录了 Cursor 账号（右上角显示我的邮箱或头像）</li>
+      <li>☐ 我跟 AI 说过话，AI 用中文回复了我</li>
+    </ul>
+
+    <p>4 个都打勾了？太棒了。<strong>关掉 Cursor 休息一下吧</strong>。准备好之后，我们去第 2 章——做出你的第一个网页。</p>
+
+    <!-- ============ 卡住了怎么办 ============ -->
+    <div class="help-box">
+      <h3>🆘 卡住了怎么办</h3>
+
+      <h4>问题 1：下载特别慢，半天下不下来</h4>
+      <p>Cursor 的服务器在国外，部分网络环境下载会慢。解决办法：</p>
+      <ul>
+        <li>换个时间段下载（晚上 11 点后通常比较快）</li>
+        <li>换个浏览器试试（Edge 通常比 Chrome 稳）</li>
+        <li>问问朋友，让会用网盘的朋友帮你传一份（认准官方文件名）</li>
+      </ul>
+
+      <h4>问题 2：打开 Cursor 后 AI 一直转圈，不回复</h4>
+      <p>这通常是网络问题。解决办法：</p>
+      <ul>
+        <li>等 1 分钟，有时只是慢一点</li>
+        <li>关掉 Cursor 重新打开</li>
+        <li>检查右上角是否显示登录状态——如果掉登录了，重新登录</li>
+        <li>切换网络（家里 WiFi 切到手机热点试试）</li>
+      </ul>
+
+      <h4>问题 3：注册时验证码总是收不到</h4>
+      <ul>
+        <li>QQ 邮箱拦截严重，换 <strong>163 邮箱</strong>或 <strong>Outlook 邮箱</strong>试试</li>
+        <li>注册前先去邮箱"<strong>设置</strong>"里把"<strong>反垃圾</strong>"等级调低</li>
+        <li>仔细检查"垃圾邮件"文件夹</li>
+      </ul>
+
+      <h4>问题 4：发送消息时提示"额度不足"或"需要付费"</h4>
+      <p>Cursor 免费版每月有一定的对话次数，正常学习教程足够用。如果看到这个提示，说明你这个月用得比较多了：</p>
+      <ul>
+        <li>等下个月（额度会重置）</li>
+        <li>注册一个新账号（用另一个邮箱）</li>
+        <li>暂时跳过当前操作，换一种问法（更简短的问题消耗少）</li>
+      </ul>
+    </div>
+
+    <!-- ============ 章末导航 ============ -->
+    <nav class="chapter-nav">
+      <a href="第0章-开始之前.html">
+        <div class="nav-label">← 上一章</div>
+        <div class="nav-title">第 0 章 · 开始之前</div>
+      </a>
+      <a href="第2章-做出第一个网页.html" class="next">
+        <div class="nav-label">下一章 →</div>
+        <div class="nav-title">第 2 章 · 做出第一个网页</div>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- 顶部进度条逻辑 -->
+  <script>
+    const progressBar = document.getElementById('progressBar');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      progressBar.style.width = progress + '%';
+    });
+  </script>
+
+</body>
+</html>

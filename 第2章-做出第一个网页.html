@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 2 章 · 做出第一个网页 — 小白也能做网页</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- 顶部进度条 -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- 顶部导航 -->
+  <nav class="top-nav">
+    <span class="series-title">📘 小白也能做网页</span>
+    <span class="chapter-tag">第 2 章</span>
+  </nav>
+
+  <main class="container">
+
+    <!-- 章节封面 -->
+    <header class="cover">
+      <span class="chapter-num">CHAPTER 02</span>
+      <h1>做出第一个网页</h1>
+      <p class="subtitle">这一章你会让 AI 帮你做出<strong>第一个真正能在浏览器打开的网页</strong>。它很简单，只显示你的名字——但<em>这是一切的开始</em>。</p>
+      <div class="meta">
+        <span class="meta-item">⏱️ 预计 25 分钟</span>
+        <span class="meta-item">🎯 难度 ★★☆☆☆</span>
+        <span class="meta-item">🎁 第一次成就感</span>
+      </div>
+    </header>
+
+    <!-- ============ 这一章你要做的事 ============ -->
+    <h2>这一章你要做的事</h2>
+
+    <ol>
+      <li>📁 建一个"项目文件夹"，专门放这个网页的所有东西</li>
+      <li>🖱️ 用 Cursor 打开这个文件夹</li>
+      <li>💬 跟 AI 说"我要一个网页"</li>
+      <li>🌐 在浏览器里打开网页，看到你做的东西</li>
+      <li>🎨 让 AI 改两个地方，感受"想改就改"的爽感</li>
+    </ol>
+
+    <div class="callout info">
+      <div class="callout-title">📌 这一章的目标不是"做漂亮"</div>
+      <p>这一章的网页会很简陋——白底黑字，就显示你的名字。<strong>这是故意的</strong>。</p>
+      <p>我们想先让你完整走通一遍"<em>提需求 → AI 帮你做 → 你看到结果</em>"的整个流程。等你跑通了，第 4 章再让网页变好看。</p>
+      <p>就像学开车——先在空场子上学起步、刹车，再上路。<strong>不要急着上高速</strong>。</p>
+    </div>
+
+    <!-- ============ 步骤 1：建项目文件夹 ============ -->
+    <h2>第 1 步：建一个项目文件夹</h2>
+
+    <p>先理解一个概念：<strong>一个网页 = 一堆文件放在一个文件夹里</strong>。</p>
+
+    <p>就像你做 PPT，会有一个文件夹专门放"<em>2024 年终汇报</em>"——里面有 PPT 文件、图片、视频。做网页也一样，需要一个文件夹专门放"<em>我的第一个网页</em>"。</p>
+
+    <div class="step">
+      <span class="step-num">1.1</span>
+      <h4>在桌面建一个新文件夹</h4>
+      <p>到电脑桌面上，<strong>右键 → 新建 → 文件夹</strong>。</p>
+      <ul>
+        <li>Mac 用户：在桌面空白处<strong>双指点击</strong>（或右键），选"<strong>新建文件夹</strong>"</li>
+        <li>Windows 用户：在桌面空白处<strong>右键</strong>，选"<strong>新建</strong> → <strong>文件夹</strong>"</li>
+      </ul>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-01 ]</div>
+        <div class="desc">桌面右键菜单，标注"新建文件夹"选项</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">1.2</span>
+      <h4>给文件夹起名</h4>
+      <p>建好的文件夹默认叫"<em>新建文件夹</em>"，我们改个名字。</p>
+      <p><strong>建议用英文名字</strong>，比如：</p>
+      <div class="prompt-box" style="border-left-color:#10b981;">
+my-first-website
+      </div>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 文件夹名字的 3 个原则</div>
+        <ul>
+          <li>✅ 全部用<strong>小写英文字母</strong>和<strong>横杠 -</strong></li>
+          <li>❌ 不要用<strong>中文</strong>（个别情况下会出问题）</li>
+          <li>❌ 不要用<strong>空格</strong>（用横杠 - 代替）</li>
+        </ul>
+        <p>这不是必须的，但用英文名最稳，能避免一些后续的奇怪问题。</p>
+      </div>
+    </div>
+
+    <!-- ============ 步骤 2：用 Cursor 打开文件夹 ============ -->
+    <h2>第 2 步：用 Cursor 打开这个文件夹</h2>
+
+    <p>这一步是新手容易卡的地方。重点：<strong>我们要打开"文件夹"，不是"文件"</strong>。</p>
+
+    <div class="callout tip">
+      <div class="callout-title">💡 文件 vs 文件夹</div>
+      <p>简单理解：</p>
+      <ul>
+        <li><strong>文件</strong> = 一张纸（比如 一个 Word 文档）</li>
+        <li><strong>文件夹</strong> = 装纸的抽屉（里面可以放好多文件）</li>
+      </ul>
+      <p>Cursor 不能"打开一张纸"，它要"打开整个抽屉"，然后才能管理抽屉里的所有文件。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">2.1</span>
+      <h4>打开 Cursor 软件</h4>
+      <p>双击桌面上的 Cursor 图标，或者从应用列表里找到它打开。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">2.2</span>
+      <h4>点菜单栏的"文件" → "打开文件夹"</h4>
+      <p>看 Cursor 窗口最顶部的菜单栏，从左数第一个是"<strong>文件</strong>"（如果还是英文 File，回到第 1 章 4.4 重启 Cursor）。</p>
+      <p><strong>点"文件"</strong>，下拉菜单里找"<strong>打开文件夹...</strong>"，<strong>点它</strong>。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-02 ]</div>
+        <div class="desc">Cursor 文件菜单展开，红框标注"打开文件夹..."选项</div>
+      </div>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 不要选"打开文件"</div>
+        <p>菜单里还有一个"<strong>打开文件</strong>"，不带"夹"字。<em>不要选那个</em>。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">2.3</span>
+      <h4>选中你刚才在桌面建的文件夹</h4>
+      <p>会弹出一个选择窗口。<strong>找到桌面</strong>，<strong>点一下</strong>你刚才建的 my-first-website 文件夹（不要双击进去），然后点窗口右下角的"<strong>打开</strong>"按钮。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-03 ]</div>
+        <div class="desc">系统选择文件夹的窗口，my-first-website 文件夹被选中（蓝色高亮），右下角"打开"按钮</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">2.4</span>
+      <h4>可能会问"是否信任此文件夹的作者？"</h4>
+      <p>第一次打开新文件夹，Cursor 会弹出一个安全提示，大意是问"<strong>你信任这个文件夹的作者吗？</strong>"。</p>
+      <p>因为这个文件夹是你自己建的，<strong>当然信任自己</strong>，所以点"<strong>是，我信任作者</strong>"。</p>
+    </div>
+
+    <div class="callout success">
+      <div class="callout-title">✅ 成功的样子</div>
+      <p>打开后，Cursor 窗口的<strong>左侧</strong>会显示你的文件夹名字（MY-FIRST-WEBSITE），下面是空的。这是对的——文件夹里现在啥都没有，AI 待会儿会帮你创建文件。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-04 ]</div>
+        <div class="desc">Cursor 成功打开空文件夹，左侧显示文件夹名，主区域为空</div>
+      </div>
+    </div>
+
+    <!-- ============ 步骤 3：跟 AI 说要一个网页 ============ -->
+    <h2>第 3 步：让 AI 帮你做出网页</h2>
+
+    <p>到了最关键的一步。<strong>你要切换到"智能体"模式</strong>——让 AI 不光说话，还能直接帮你创建文件。</p>
+
+    <div class="callout info">
+      <div class="callout-title">📌 Cursor 的两种 AI 模式</div>
+      <p>Cursor 的 AI 有两种工作方式，先理解一下：</p>
+      <ul>
+        <li>💬 <strong>聊天（Ask）</strong>：AI 只回答问题，<em>不动你的文件</em>。像问朋友问题。</li>
+        <li>🤖 <strong>智能体（Agent）</strong>：AI 直接<em>帮你创建文件、改文件</em>。像有个程序员朋友直接帮你干活。</li>
+      </ul>
+      <p>这一章我们用<strong>智能体（Agent）模式</strong>，因为我们要让 AI 直接帮你做出文件。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">3.1</span>
+      <h4>打开右侧的对话面板</h4>
+      <p>看 Cursor 窗口的<strong>最右边</strong>，应该有对话面板。如果没看到：</p>
+      <ul>
+        <li>Mac：按 <span class="term"><span class="en">Cmd</span></span> + <span class="term"><span class="en">L</span></span></li>
+        <li>Windows：按 <span class="term"><span class="en">Ctrl</span></span> + <span class="term"><span class="en">L</span></span></li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <span class="step-num">3.2</span>
+      <h4>切换到"智能体（Agent）"模式</h4>
+      <p>对话面板的<strong>底部</strong>（输入框附近），有一个小下拉菜单，可能写着 <span class="term"><span class="en">Ask</span></span>（询问）或 <span class="term"><span class="en">Chat</span></span>（聊天）。</p>
+      <p><strong>点这个下拉菜单</strong>，选 <span class="term"><span class="en">Agent</span></span>（智能体）。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-05 ]</div>
+        <div class="desc">Cursor 对话面板底部，红框标注模式切换下拉菜单，已切换到 Agent</div>
+      </div>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 找不到 Agent 选项？</div>
+        <p>不同版本的 Cursor 界面可能稍有不同。如果找不到，可以：</p>
+        <ul>
+          <li>找名字带 <strong>Composer</strong>（作曲家）的按钮，作用相同</li>
+          <li>实在找不到的话，直接发消息给 AI 也行——它会用聊天模式回答你怎么做，你跟着做就行</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">3.3</span>
+      <h4>把下面这段话复制粘贴给 AI</h4>
+      <div class="prompt-box">
+请帮我做一个最简单的网页 index.html，要求：
+
+1. 网页的标题（浏览器标签上显示的文字）是"我的第一个网页"
+2. 网页正中间用大字显示"你好，我是 [你的名字]"
+3. 文字下面有一行小字写"这是我的第一个网页"
+4. 用中文显示，背景白色，文字黑色
+5. 文件直接放在当前文件夹里，不要建子文件夹
+
+写好之后告诉我怎么在浏览器里打开看效果。
+      </div>
+      <p><strong>把方括号里的"<em>[你的名字]</em>"换成你自己的名字</strong>，然后粘贴到 Cursor 的输入框，按 Enter 发送。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">3.4</span>
+      <h4>看 AI 干活</h4>
+      <p>发送之后，神奇的事情发生了——AI 会在<strong>对话面板里</strong>显示它在做什么：</p>
+      <ul>
+        <li>它会说"我来帮你创建这个网页"</li>
+        <li>然后你会看到"<strong>正在创建文件 index.html</strong>"之类的提示</li>
+        <li>同时 Cursor 左侧的文件列表里，会冒出一个<strong>新文件</strong>叫 <span class="term"><span class="en">index.html</span></span></li>
+      </ul>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-06 ]</div>
+        <div class="desc">AI 正在创建 index.html，左侧文件列表新增文件，右侧对话面板显示进度</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">3.5</span>
+      <h4>可能需要点"接受（Accept）"按钮</h4>
+      <p>AI 创建文件后，可能会让你确认。在对话面板上方或文件区域，会出现一个 <span class="term"><span class="en">Accept</span></span>（接受）或<strong>"接受所有"</strong>按钮。</p>
+      <p><strong>点它</strong>，AI 写的内容才会真正保存到文件里。</p>
+      <div class="callout tip">
+        <div class="callout-title">💡 为什么要"接受"？</div>
+        <p>这是 Cursor 的安全设计——AI 写的代码<strong>需要你确认</strong>才生效，避免它乱改你的东西。这一章你可以放心点接受。</p>
+      </div>
+    </div>
+
+    <!-- ============ 步骤 4：在浏览器打开网页 ============ -->
+    <h2>第 4 步：在浏览器里打开你的网页</h2>
+
+    <p>网页文件已经做好了，现在我们要"运行"它——也就是用浏览器打开看看长什么样。</p>
+
+    <div class="step">
+      <span class="step-num">4.1</span>
+      <h4>找到刚才建的文件夹</h4>
+      <p>到桌面上，找到 my-first-website 文件夹，<strong>双击进去</strong>。</p>
+      <p>你会看到里面有一个文件叫 <span class="term"><span class="en">index.html</span></span>，<em>这就是 AI 帮你做的网页</em>。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-07 ]</div>
+        <div class="desc">my-first-website 文件夹内部，里面有一个 index.html 文件</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">4.2</span>
+      <h4>用浏览器打开 index.html</h4>
+      <p>有<strong>两种方法</strong>，挑一种你喜欢的：</p>
+
+      <h4 style="margin-top:1.5rem;">方法 1：直接拖（最简单）</h4>
+      <p>打开你的浏览器（Chrome、Edge、Safari 都行），让浏览器和文件夹两个窗口同时显示。然后<strong>把 index.html 文件直接拖到浏览器窗口里</strong>，松手。</p>
+
+      <h4 style="margin-top:1.5rem;">方法 2：右键打开</h4>
+      <p><strong>右键点</strong> index.html，选 <strong>"打开方式"</strong>，再选你电脑上的浏览器（Chrome、Edge、Safari 等）。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-08 ]</div>
+        <div class="desc">右键 index.html 的菜单，"打开方式"展开后选择浏览器</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">4.3</span>
+      <h4>看到你的网页了！</h4>
+      <p>浏览器会打开一个白色的页面，正中间用大字显示<strong>"你好，我是 ××"</strong>，下面是"<em>这是我的第一个网页</em>"。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-09 ]</div>
+        <div class="desc">浏览器中显示成功打开的简单网页，白底黑字，标签上是"我的第一个网页"</div>
+      </div>
+    </div>
+
+    <div class="callout success">
+      <div class="callout-title">🎉 你做出了第一个网页！</div>
+      <p>认真看一眼浏览器的标签上——是不是写着"<strong>我的第一个网页</strong>"？再看看页面正中间的字——<strong>是你的名字</strong>。</p>
+      <p>就在 5 分钟前，这个文件夹还是空的。<em>是你提的需求，让它从无到有出现的</em>。</p>
+      <p>你现在就是个会做网页的人了。</p>
+    </div>
+
+    <!-- ============ 步骤 5：让 AI 改两个地方 ============ -->
+    <h2>第 5 步：让 AI 改两个地方</h2>
+
+    <p>做出来只是开始，<strong>能改才是真本事</strong>。我们让 AI 改两个地方，感受一下"想改就改"的爽感。</p>
+
+    <div class="step">
+      <span class="step-num">5.1</span>
+      <h4>第一个修改：把背景换成颜色</h4>
+      <p>回到 Cursor，在对话面板里发这句话：</p>
+      <div class="prompt-box">
+请把网页的背景改成淡蓝色，文字改成深蓝色。
+      </div>
+      <p>AI 会修改 index.html 文件。和上次一样，可能需要你点"<strong>接受</strong>"。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">5.2</span>
+      <h4>看修改后的效果</h4>
+      <p>回到刚才的浏览器窗口，<strong>按一下 F5</strong>（刷新页面）。</p>
+      <ul>
+        <li>Mac 用户：按 <span class="term"><span class="en">Cmd</span></span> + <span class="term"><span class="en">R</span></span></li>
+        <li>Windows 用户：直接按 <span class="term"><span class="en">F5</span></span>，或 <span class="term"><span class="en">Ctrl</span></span> + <span class="term"><span class="en">R</span></span></li>
+      </ul>
+      <p>页面立刻就变成淡蓝色了。<em>AI 真的改了你的网页</em>。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 2-10 ]</div>
+        <div class="desc">修改后的网页，淡蓝色背景 + 深蓝色文字</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">5.3</span>
+      <h4>第二个修改：加一句话</h4>
+      <p>继续在对话面板里发：</p>
+      <div class="prompt-box">
+请在网页最下面加一行小字，写"我正在跟着教程学做网页 ✨"，颜色用浅灰色。
+      </div>
+      <p>AI 改完，刷新浏览器，新的一行就出现在底部了。</p>
+    </div>
+
+    <div class="callout tip">
+      <div class="callout-title">💡 这就是 Vibe Coding 的工作流</div>
+      <p>你刚才做的这个循环就是<strong>Vibe Coding 的核心</strong>：</p>
+      <ol>
+        <li><strong>提需求</strong>（用中文说想要什么）</li>
+        <li><strong>AI 写代码</strong>（你点接受）</li>
+        <li><strong>看效果</strong>（刷新浏览器）</li>
+        <li><strong>不满意 → 提新需求</strong>（回到第 1 步）</li>
+      </ol>
+      <p>就这 4 步，循环往复。<em>整套教程其实就是反复在做这件事</em>，越做越熟。</p>
+    </div>
+
+    <!-- ============ 自由发挥 ============ -->
+    <h2>额外：你也可以自己试试</h2>
+
+    <p>趁热打铁，自己再让 AI 改几个地方。下面是一些你可以照搬的句子：</p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>你想要什么</th>
+          <th>怎么跟 AI 说</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>把字变大</td>
+          <td>"请把中间的大字再放大一点"</td>
+        </tr>
+        <tr>
+          <td>换字体</td>
+          <td>"请把字体换成圆润可爱的风格"</td>
+        </tr>
+        <tr>
+          <td>加一个表情</td>
+          <td>"请在我的名字后面加一个挥手的表情"</td>
+        </tr>
+        <tr>
+          <td>调整位置</td>
+          <td>"请把内容稍微往上一点，不要正中间"</td>
+        </tr>
+        <tr>
+          <td>加边框</td>
+          <td>"请给中间的文字加一个圆角的浅色边框"</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout warning">
+      <div class="callout-title">⚠️ 提需求的小技巧</div>
+      <ul>
+        <li>✅ <strong>具体一点</strong>：说"淡蓝色"比说"好看的颜色"好</li>
+        <li>✅ <strong>一次改一两个地方</strong>：一次改一堆容易出问题</li>
+        <li>✅ <strong>不满意可以让它"再调一下"</strong>：就像跟设计师沟通</li>
+        <li>❌ <strong>不要追求完美</strong>：先把流程跑熟，第 4 章再做美化</li>
+      </ul>
+    </div>
+
+    <!-- ============ 检查点 ============ -->
+    <h2>✅ 检查点</h2>
+
+    <p>在进入第 3 章之前，确认这些都做到了：</p>
+
+    <ul style="list-style:none; margin-left:0;">
+      <li>☐ 桌面上有一个 my-first-website 文件夹</li>
+      <li>☐ 文件夹里有一个 index.html 文件</li>
+      <li>☐ 双击 index.html 后浏览器能打开，能看到我的名字</li>
+      <li>☐ 我让 AI 改过至少一次，刷新浏览器后真的变了</li>
+    </ul>
+
+    <p>都打勾？太棒了——<strong>你已经会做最简单的网页了</strong>。</p>
+
+    <p>但故事不会一直顺利。下一章，我们要面对一个所有人都会遇到的问题——<strong>报错</strong>。学会和报错做朋友，你就稳了。</p>
+
+    <!-- ============ 卡住了怎么办 ============ -->
+    <div class="help-box">
+      <h3>🆘 卡住了怎么办</h3>
+
+      <h4>问题 1：AI 不创建文件，只是回答了一堆话</h4>
+      <p>你可能在<strong>聊天（Ask）模式</strong>而不是<strong>智能体（Agent）模式</strong>。回到 3.2 步，确认底部下拉菜单选的是 <span class="term"><span class="en">Agent</span></span>。</p>
+      <p>实在切不过去？把这句话发给 AI：</p>
+      <div class="prompt-box">
+请你直接帮我创建文件，不要只是给我看代码。如果你做不到，请告诉我应该点哪里切换模式。
+      </div>
+
+      <h4>问题 2：浏览器打开 index.html 后是空白页</h4>
+      <ul>
+        <li>检查你是不是忘了点"<strong>接受（Accept）</strong>"——AI 写的内容没保存</li>
+        <li>用 Cursor 打开 index.html 文件，看看里面有没有内容（应该有一堆 &lt; 和 &gt; 的符号）</li>
+        <li>如果文件里真的是空的，把"问题 1"的话术发给 AI</li>
+      </ul>
+
+      <h4>问题 3：浏览器打开的不是网页，而是显示一堆代码</h4>
+      <p>这通常是因为你<strong>右键 → 打开方式</strong>选错了，选成"<em>记事本</em>"或"<em>文本编辑</em>"了。</p>
+      <p>关掉这个窗口，重新右键 index.html → 打开方式 → 选你的<strong>浏览器</strong>（Chrome、Edge、Safari）。</p>
+
+      <h4>问题 4：双击 index.html 没反应，或者用错软件打开</h4>
+      <p>不要双击。用<strong>右键 → 打开方式</strong>明确指定用浏览器打开。或者用最稳的"<strong>方法 1：直接拖到浏览器</strong>"。</p>
+
+      <h4>问题 5：刷新浏览器后页面没变化</h4>
+      <ul>
+        <li>确认你点了"<strong>接受</strong>"，AI 的修改才会生效</li>
+        <li>试试"<strong>强制刷新</strong>"：Mac 按 <span class="term"><span class="en">Cmd+Shift+R</span></span>，Windows 按 <span class="term"><span class="en">Ctrl+F5</span></span></li>
+        <li>关掉浏览器标签，重新拖一次 index.html</li>
+      </ul>
+
+      <h4>问题 6：AI 给我的不是 index.html 而是别的文件名</h4>
+      <p>没关系，名字不重要，能打开就行。但<strong>建议让 AI 改成 index.html</strong>：</p>
+      <div class="prompt-box">
+请把刚才创建的文件改名为 index.html，方便后续使用。
+      </div>
+    </div>
+
+    <!-- ============ 章末导航 ============ -->
+    <nav class="chapter-nav">
+      <a href="第1章-装好AI搭子.html">
+        <div class="nav-label">← 上一章</div>
+        <div class="nav-title">第 1 章 · 装好你的 AI 搭子</div>
+      </a>
+      <a href="第3章-看懂报错.html" class="next">
+        <div class="nav-label">下一章 →</div>
+        <div class="nav-title">第 3 章 · 看懂"红字"</div>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- 顶部进度条逻辑 -->
+  <script>
+    const progressBar = document.getElementById('progressBar');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      progressBar.style.width = progress + '%';
+    });
+  </script>
+
+</body>
+</html>

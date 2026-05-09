@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 5 章 · 把网页发给朋友看 — 小白也能做网页</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- 顶部进度条 -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- 顶部导航 -->
+  <nav class="top-nav">
+    <span class="series-title">📘 小白也能做网页</span>
+    <span class="chapter-tag">第 5 章</span>
+  </nav>
+
+  <main class="container">
+
+    <!-- 章节封面 -->
+    <header class="cover">
+      <span class="chapter-num">CHAPTER 05</span>
+      <h1>把网页发给朋友看</h1>
+      <p class="subtitle">网页做好了，但现在它<strong>只在你自己电脑上</strong>。这一章我们解决一个简单的问题：<em>怎么让你的朋友也能看到？</em></p>
+      <div class="meta">
+        <span class="meta-item">⏱️ 预计 15 分钟</span>
+        <span class="meta-item">🎯 难度 ★★☆☆☆</span>
+        <span class="meta-item">📤 出门前最后一关</span>
+      </div>
+    </header>
+
+    <!-- ============ 三种方案 ============ -->
+    <h2>3 种方案，按难度选</h2>
+
+    <p>给朋友看你的网页，有 3 种方法，从简单到稍复杂：</p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>方案</th>
+          <th>难度</th>
+          <th>朋友看到的样子</th>
+          <th>推荐场景</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>① 直接发文件</strong></td>
+          <td>★☆☆☆☆</td>
+          <td>下载文件，双击打开</td>
+          <td>给 1~2 个亲近朋友看</td>
+        </tr>
+        <tr>
+          <td><strong>② 发截图或录屏</strong></td>
+          <td>★☆☆☆☆</td>
+          <td>看图或视频</td>
+          <td>朋友圈、微博"炫耀"</td>
+        </tr>
+        <tr>
+          <td><strong>③ 部署到网上</strong></td>
+          <td>★★★☆☆</td>
+          <td>点链接，跟普通网站一样</td>
+          <td>正式发布，可以发给任何人</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout info">
+      <div class="callout-title">📌 这一阶段教程的范围</div>
+      <p>这套教程的<strong>第一阶段</strong>，我们重点讲方案 ① 和 ②。<em>方案 ③（部署到网上）</em>会在<strong>下一阶段</strong>详细教，因为部署涉及一些新概念，专门用一章会更清楚。</p>
+      <p>但这一章末尾会给你<strong>方案 ③ 的入门指引</strong>，如果你迫不及待想发链接给所有人，可以参考。</p>
+    </div>
+
+    <!-- ============ 方案 1：直接发文件 ============ -->
+    <h2>方案 ①：直接把文件发给朋友</h2>
+
+    <p>这是最简单、最直接的方法。<strong>把整个文件夹打包发过去</strong>，朋友双击就能看。</p>
+
+    <div class="step">
+      <span class="step-num">1.1</span>
+      <h4>把文件夹压缩成 ZIP</h4>
+      <p>到桌面上，找到 my-first-website 文件夹：</p>
+      <ul>
+        <li>Mac 用户：<strong>右键文件夹</strong> → 选"<strong>压缩 my-first-website</strong>"</li>
+        <li>Windows 用户：<strong>右键文件夹</strong> → 选"<strong>发送到</strong>" → "<strong>压缩文件夹</strong>"（或者用"<em>压缩到 ZIP 文件</em>"）</li>
+      </ul>
+      <p>桌面上会多出一个 <span class="term"><span class="en">my-first-website.zip</span></span> 文件。这就是要发给朋友的"<em>包裹</em>"。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 5-01 ]</div>
+        <div class="desc">桌面右键文件夹的菜单，标注"压缩"选项；旁边显示生成的 .zip 文件</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">1.2</span>
+      <h4>用微信/QQ 发给朋友</h4>
+      <p>把 .zip 文件直接拖到微信对话框里，点发送。</p>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 微信传文件注意</div>
+        <ul>
+          <li>微信对文件大小有限制（一般 100MB 以内没问题）。如果你的文件夹里有很多大图，可能传不过去——<strong>用百度网盘或 QQ</strong>更稳</li>
+          <li>压缩文件在<strong>手机微信里看不了网页</strong>，朋友需要在<em>电脑上</em>解压、打开</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">1.3</span>
+      <h4>告诉朋友怎么打开</h4>
+      <p>因为朋友也可能是小白，<strong>把这段说明一起发给他</strong>：</p>
+      <div class="prompt-box" style="border-left-color:#10b981;">
+我做了个个人主页，发给你看看 ❤️
+
+打开方式：
+1. 把这个 .zip 文件下载到电脑
+2. 双击解压（Mac 直接双击就行；Windows 右键选"解压到当前文件夹"）
+3. 打开解压出来的文件夹
+4. 把里面的 index.html 文件拖到浏览器窗口里
+5. 就能看到啦！
+      </div>
+    </div>
+
+    <div class="callout warning">
+      <div class="callout-title">⚠️ 这个方案的局限</div>
+      <ul>
+        <li>❌ 朋友<strong>必须用电脑</strong>，手机看不方便</li>
+        <li>❌ 你<em>每次更新</em>都要重新打包发一次</li>
+        <li>❌ 不能发到朋友圈、微博这种公开场合</li>
+      </ul>
+      <p>如果你想方便地分享给很多人，下面的方案 ③ 才是最终方案。</p>
+    </div>
+
+    <!-- ============ 方案 2：截图或录屏 ============ -->
+    <h2>方案 ②：发截图或录屏</h2>
+
+    <p>这个方案最适合<strong>发朋友圈、小红书、微博</strong>——展示成果，但不需要别人真的去打开网页。</p>
+
+    <h3>方法 A：截图（最简单）</h3>
+
+    <div class="step">
+      <span class="step-num">A.1</span>
+      <h4>用浏览器全屏截图</h4>
+      <p>方法是 Cursor 之外的浏览器自带功能：</p>
+      <ul>
+        <li><strong>Mac 全屏截图</strong>：<span class="term"><span class="en">Cmd+Shift+4</span></span>，然后按<strong>空格键</strong>，然后点击浏览器窗口</li>
+        <li><strong>Windows 全屏截图</strong>：用自带的"<strong>截图工具</strong>"或按 <span class="term"><span class="en">Win+Shift+S</span></span></li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <span class="step-num">A.2</span>
+      <h4>截"长图"展示完整网页</h4>
+      <p>如果你的网页很长，需要"<strong>滚动截屏</strong>"才能截全。最简单的办法：</p>
+      <ol>
+        <li>用<strong>手机</strong>访问你的网页（按第 4 章的方法 B 把文件传到手机）</li>
+        <li>用手机自带的<strong>滚动截屏</strong>功能（华为/小米/三星都有）</li>
+        <li>得到一张完整的长图</li>
+      </ol>
+      <p>这种方式做出的长图特别适合发朋友圈。</p>
+    </div>
+
+    <h3>方法 B：录屏（更生动）</h3>
+
+    <div class="step">
+      <span class="step-num">B.1</span>
+      <h4>录一段网页操作的视频</h4>
+      <ul>
+        <li><strong>Mac 录屏</strong>：按 <span class="term"><span class="en">Cmd+Shift+5</span></span>，选择录制区域</li>
+        <li><strong>Windows 录屏</strong>：按 <span class="term"><span class="en">Win+G</span></span> 打开 Xbox Game Bar 录屏功能</li>
+      </ul>
+      <p>录的时候<strong>慢慢往下滚动</strong>，让观众看清整个网页。10~20 秒就够。</p>
+    </div>
+
+    <div class="callout tip">
+      <div class="callout-title">💡 录屏小心机</div>
+      <p>把录屏配上一段<strong>背景音乐</strong>，发到小红书或抖音，效果最好。"<em>我用 AI 做了一个网页</em>"这种话题在 2025 年还是流量密码。</p>
+    </div>
+
+    <!-- ============ 方案 3：部署预告 ============ -->
+    <h2>方案 ③：部署到网上（进阶预告）</h2>
+
+    <p>这是<strong>真正的"做网站"</strong>——你会得到一个可以发给任何人的网址，比如：</p>
+
+    <div class="prompt-box" style="border-left-color:#10b981;">
+https://我的名字.edgeone.app
+    </div>
+
+    <p>朋友点这个链接，<strong>不用下载任何文件，直接就能看你的网页</strong>。</p>
+
+    <h3>这个方案为什么放到下一阶段？</h3>
+
+    <p>"<em>部署</em>"听起来高大上，但其实操作不复杂——核心就是：</p>
+    <ol>
+      <li>注册一个免费的<strong>静态网页托管服务</strong>账号（比如 EdgeOne Pages、Vercel）</li>
+      <li>把你的文件夹<strong>上传上去</strong></li>
+      <li>得到一个网址</li>
+    </ol>
+
+    <p>但<strong>每个步骤都有坑</strong>：</p>
+    <ul>
+      <li>注册需要手机验证、有时候需要实名</li>
+      <li>第一次上传需要装一个工具（叫 <em>Git</em>，新概念）</li>
+      <li>部署失败时的报错处理，需要学一些新东西</li>
+      <li>自定义域名又是另一个故事</li>
+    </ul>
+
+    <p>所以我把它单独留到<strong>下一阶段</strong>，做一整章详细讲。<em>这一阶段，你先用方案 ① 和 ② 享受成果。</em></p>
+
+    <h3>不愿等？给你 3 个最快上手的入口</h3>
+
+    <p>如果你<strong>真的等不及想发链接</strong>，下面给你 3 个最简单的免费部署平台。<em>不在这套教程的辅导范围内</em>，但你可以自己摸索 + 让 AI 帮你：</p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>平台</th>
+          <th>特点</th>
+          <th>友好度</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>EdgeOne Pages</strong>（腾讯）</td>
+          <td>国内访问快，中文界面，支持拖拽上传</td>
+          <td>⭐⭐⭐⭐⭐ 最推荐</td>
+        </tr>
+        <tr>
+          <td><strong>Cloudflare Pages</strong></td>
+          <td>国外平台，国内访问基本稳定，免费额度大</td>
+          <td>⭐⭐⭐ 英文界面</td>
+        </tr>
+        <tr>
+          <td><strong>Vercel</strong></td>
+          <td>程序员最爱，国内访问不太稳</td>
+          <td>⭐⭐ 需要梯子</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout tip">
+      <div class="callout-title">💡 自己摸索的话术</div>
+      <p>找好平台后，注册账号，然后把这段话发给 Cursor 里的 AI：</p>
+      <div class="prompt-box">
+我有一个 my-first-website 文件夹，里面有 index.html 和 avatar.jpg。
+
+我想把这个网页部署到 [EdgeOne Pages / Cloudflare Pages / Vercel] 上，让朋友通过链接能看到。
+
+请用最简单的方法一步步教我，假设我什么都不懂。每一步告诉我具体点哪里、输什么字。
+      </div>
+      <p>跟着 AI 一步步走就行。<em>遇到问题用第 3 章的"万能话术"</em>。</p>
+    </div>
+
+    <!-- ============ 部署前的准备清单 ============ -->
+    <h2>部署前的准备清单</h2>
+
+    <p>无论你现在部署还是以后部署，<strong>正式发给陌生人之前</strong>，请按这个清单检查一遍你的网页：</p>
+
+    <div class="callout danger">
+      <div class="callout-title">🚨 隐私和安全检查</div>
+      <ul>
+        <li>☐ 网页上的<strong>姓名</strong>是你愿意公开的吗？（建议用昵称或英文名）</li>
+        <li>☐ <strong>没有</strong>放真实身份证号、手机号、详细家庭住址</li>
+        <li>☐ 邮箱是<em>专门对外</em>的，不是工作主邮箱或银行绑定邮箱</li>
+        <li>☐ 微信号/社交账号是<em>愿意被陌生人加</em>的</li>
+        <li>☐ 头像照片是<em>你愿意公开的</em>，不涉及他人肖像</li>
+      </ul>
+    </div>
+
+    <div class="callout warning">
+      <div class="callout-title">⚠️ 内容质量检查</div>
+      <ul>
+        <li>☐ 没有错别字（请认真读一遍）</li>
+        <li>☐ 在手机宽度下也好看</li>
+        <li>☐ 联系方式都是<em>真实有效</em>的</li>
+        <li>☐ 网页打开没有报错（控制台没有红字）</li>
+      </ul>
+    </div>
+
+    <!-- ============ 庆祝 ============ -->
+    <h2>停下来，认真庆祝一下</h2>
+
+    <p>从第 0 章看到这里，你做了一件<strong>很多人想做但没做成的事</strong>——你做出了自己的网页。</p>
+
+    <p>停下来，做一件事：</p>
+
+    <div class="callout success">
+      <div class="callout-title">🎁 任务：发给至少一个人</div>
+      <p>用上面的方案 ① 或 ②，<strong>把你的成果发给一个朋友</strong>。可以是：</p>
+      <ul>
+        <li>家人——他们会很惊讶</li>
+        <li>大学同学——制造话题</li>
+        <li>同事——让人刮目相看</li>
+        <li>对象——浪漫又有趣</li>
+      </ul>
+      <p>不要默默地完成、默默地关闭。<em>分享出去，那种被人称赞的感觉</em>，是你坚持学下去的最大动力。</p>
+    </div>
+
+    <!-- ============ 检查点 ============ -->
+    <h2>✅ 检查点</h2>
+
+    <ul style="list-style:none; margin-left:0;">
+      <li>☐ 我把文件夹压缩成了 .zip</li>
+      <li>☐ 我截过至少一张网页的图，或录过一段录屏</li>
+      <li>☐ 我把成果分享给了至少一个人</li>
+      <li>☐ 我看了"部署前的准备清单"，知道未来正式发布前要检查什么</li>
+    </ul>
+
+    <p>都打勾？最后一章——<strong>接下来你能做什么</strong>，给你指几条路。</p>
+
+    <!-- ============ 卡住了怎么办 ============ -->
+    <div class="help-box">
+      <h3>🆘 卡住了怎么办</h3>
+
+      <h4>问题 1：朋友打开 .zip 后看不到网页</h4>
+      <p>朋友需要先<strong>解压</strong>，再打开里面的 index.html。</p>
+      <p>常见的卡点：</p>
+      <ul>
+        <li>朋友<strong>没解压</strong>就直接打开 zip 里的 index.html——大部分电脑这样不能正常显示。让他先解压</li>
+        <li>朋友<strong>用记事本打开</strong>了 index.html——指导他用浏览器打开（参考第 2 章 4.2）</li>
+        <li>朋友是<strong>手机用户</strong>——手机看 .zip 比较麻烦，建议用方案 ②（截图）</li>
+      </ul>
+
+      <h4>问题 2：我想加更多内容/做更复杂的功能</h4>
+      <p>这是好事，说明你已经"<em>上瘾</em>"了。<strong>第 6 章会告诉你怎么继续学</strong>。</p>
+      <p>不过先按住手，<em>把当前的版本好好保存一份</em>。然后再去探索新的：</p>
+      <ul>
+        <li>把 my-first-website 文件夹复制一份，重命名为 <span class="term"><span class="en">my-first-website-v1</span></span> 备份</li>
+        <li>在原文件夹上继续改</li>
+        <li>这样就算改坏了，还能回到 v1</li>
+      </ul>
+
+      <h4>问题 3：我想现在就部署，但不知道怎么开始</h4>
+      <p>建议你<strong>等下一阶段教程</strong>。如果实在等不及：</p>
+      <ol>
+        <li>访问 <span class="term"><span class="en">edgeone.ai</span></span>（腾讯 EdgeOne）</li>
+        <li>注册账号，进入 EdgeOne Pages</li>
+        <li>选择"<strong>从本地直接上传</strong>"或"<strong>拖拽部署</strong>"</li>
+        <li>把整个 my-first-website 文件夹拖进去</li>
+      </ol>
+      <p>遇到具体问题，把"万能话术"和报错截图发给 Cursor 里的 AI 让它教你。</p>
+
+      <h4>问题 4：朋友说"看不出来这是你做的吧？"</h4>
+      <p>把 Cursor 的对话历史录屏给他看就行——<strong>整个过程是你和 AI 对话出来的</strong>，<em>没有比这更真实的"作品证明"了</em>。</p>
+    </div>
+
+    <!-- ============ 章末导航 ============ -->
+    <nav class="chapter-nav">
+      <a href="第4章-让网页更像样.html">
+        <div class="nav-label">← 上一章</div>
+        <div class="nav-title">第 4 章 · 让网页更像样</div>
+      </a>
+      <a href="第6章-接下来.html" class="next">
+        <div class="nav-label">下一章 →</div>
+        <div class="nav-title">第 6 章 · 接下来你能做什么</div>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- 顶部进度条逻辑 -->
+  <script>
+    const progressBar = document.getElementById('progressBar');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      progressBar.style.width = progress + '%';
+    });
+  </script>
+
+</body>
+</html>

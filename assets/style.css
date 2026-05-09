@@ -1,0 +1,495 @@
+/* ==========================================
+   小白也能做网页 - 通用样式表
+   设计原则：
+   - 中文阅读友好（行高、字重、字距）
+   - 移动端可读（响应式）
+   - 重点突出（提示框、警告框、关键步骤）
+   ========================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+    "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  background: #faf9f6;
+  color: #2c2c2c;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== 顶部进度条 ===== */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #ff6b35, #f7c948);
+  z-index: 1000;
+  transition: width 0.1s ease;
+  width: 0%;
+}
+
+/* ===== 顶部导航 ===== */
+.top-nav {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.top-nav .series-title {
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.top-nav .chapter-tag {
+  background: #ff6b35;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* ===== 主体容器 ===== */
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 5rem;
+}
+
+/* ===== 章节封面 ===== */
+.cover {
+  text-align: center;
+  padding: 3rem 0 4rem;
+  border-bottom: 2px dashed #e8e8e8;
+  margin-bottom: 3rem;
+}
+
+.cover .chapter-num {
+  display: inline-block;
+  background: #fff3e8;
+  color: #ff6b35;
+  padding: 0.4rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 1.5rem;
+}
+
+.cover h1 {
+  font-size: 2.4rem;
+  line-height: 1.4;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.cover .subtitle {
+  font-size: 1.15rem;
+  color: #666;
+  font-weight: 400;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.cover .meta {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-size: 0.9rem;
+  color: #999;
+  flex-wrap: wrap;
+}
+
+.cover .meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* ===== 标题层级 ===== */
+h2 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin: 3rem 0 1.2rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 3px solid #ff6b35;
+  display: inline-block;
+  color: #1a1a1a;
+}
+
+h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 2.2rem 0 0.9rem;
+  color: #1a1a1a;
+}
+
+h4 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin: 1.5rem 0 0.7rem;
+  color: #2c2c2c;
+}
+
+/* ===== 段落 ===== */
+p {
+  margin: 1rem 0;
+  color: #2c2c2c;
+}
+
+strong {
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+em {
+  font-style: normal;
+  background: linear-gradient(180deg, transparent 60%, #ffe9b8 60%);
+  padding: 0 0.15rem;
+}
+
+/* 行内中文 + 英文术语 */
+.term {
+  display: inline-block;
+  background: #f0f0f0;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 0.05rem 0.4rem;
+  font-size: 0.92em;
+  color: #555;
+  margin: 0 0.15em;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", monospace;
+}
+
+.term .en {
+  color: #ff6b35;
+  font-weight: 600;
+}
+
+/* ===== 列表 ===== */
+ul, ol {
+  margin: 1rem 0 1rem 1.5rem;
+}
+
+li {
+  margin: 0.5rem 0;
+}
+
+/* ===== 提示框系列 ===== */
+.callout {
+  margin: 1.8rem 0;
+  padding: 1.2rem 1.4rem;
+  border-radius: 10px;
+  border-left: 4px solid;
+  position: relative;
+}
+
+.callout .callout-title {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.callout p:last-child {
+  margin-bottom: 0;
+}
+
+/* 类型：信息（蓝） */
+.callout.info {
+  background: #eff6ff;
+  border-left-color: #3b82f6;
+  color: #1e3a8a;
+}
+
+/* 类型：成功（绿） */
+.callout.success {
+  background: #ecfdf5;
+  border-left-color: #10b981;
+  color: #064e3b;
+}
+
+/* 类型：警告（黄） */
+.callout.warning {
+  background: #fffbeb;
+  border-left-color: #f59e0b;
+  color: #78350f;
+}
+
+/* 类型：危险（红） */
+.callout.danger {
+  background: #fef2f2;
+  border-left-color: #ef4444;
+  color: #7f1d1d;
+}
+
+/* 类型：小贴士（紫） */
+.callout.tip {
+  background: #faf5ff;
+  border-left-color: #a855f7;
+  color: #581c87;
+}
+
+/* ===== 步骤卡片 ===== */
+.step {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+  position: relative;
+}
+
+.step .step-num {
+  position: absolute;
+  top: -14px;
+  left: 1.5rem;
+  background: #ff6b35;
+  color: white;
+  font-weight: 700;
+  padding: 0.25rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.step h4 {
+  margin-top: 0.5rem;
+}
+
+/* ===== 截图占位 ===== */
+.screenshot-placeholder {
+  background: repeating-linear-gradient(
+    45deg,
+    #f5f5f5,
+    #f5f5f5 10px,
+    #ececec 10px,
+    #ececec 20px
+  );
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  padding: 2.5rem 1.5rem;
+  margin: 1.5rem 0;
+  text-align: center;
+  color: #888;
+}
+
+.screenshot-placeholder .icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.screenshot-placeholder .label {
+  font-weight: 700;
+  color: #555;
+  margin-bottom: 0.4rem;
+}
+
+.screenshot-placeholder .desc {
+  font-size: 0.9rem;
+  color: #888;
+  line-height: 1.6;
+}
+
+/* 真实截图样式 */
+.screenshot {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== 提示词区块（可复制） ===== */
+.prompt-box {
+  background: #1e293b;
+  color: #f1f5f9;
+  border-radius: 10px;
+  padding: 1.25rem 1.4rem;
+  margin: 1.2rem 0;
+  font-family: "SF Mono", "Monaco", "Menlo", "Consolas", "PingFang SC",
+    "Microsoft YaHei", monospace;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  position: relative;
+  border-left: 4px solid #f7c948;
+}
+
+.prompt-box::before {
+  content: "💬 复制下面这段话发给 AI";
+  display: block;
+  font-size: 0.8rem;
+  color: #f7c948;
+  margin-bottom: 0.7rem;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-weight: 600;
+}
+
+/* ===== 对比表 ===== */
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.compare-table th,
+.compare-table td {
+  padding: 0.8rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.compare-table th {
+  background: #fff3e8;
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.compare-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ===== 章末导航 ===== */
+.chapter-nav {
+  margin-top: 5rem;
+  padding-top: 2rem;
+  border-top: 2px dashed #e8e8e8;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.chapter-nav a {
+  flex: 1;
+  min-width: 180px;
+  padding: 1rem 1.25rem;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #2c2c2c;
+  transition: all 0.2s ease;
+}
+
+.chapter-nav a:hover {
+  border-color: #ff6b35;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(255, 107, 53, 0.15);
+}
+
+.chapter-nav .nav-label {
+  font-size: 0.8rem;
+  color: #999;
+  margin-bottom: 0.3rem;
+}
+
+.chapter-nav .nav-title {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.chapter-nav .next {
+  text-align: right;
+}
+
+/* ===== 卡住了怎么办（兜底框） ===== */
+.help-box {
+  margin: 3rem 0 1rem;
+  padding: 1.5rem 1.75rem;
+  background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%);
+  border-radius: 12px;
+  border: 1px solid #fde68a;
+}
+
+.help-box h3 {
+  margin-top: 0;
+  color: #92400e;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.help-box ul {
+  margin-bottom: 0;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width: 640px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .container {
+    padding: 1.25rem 1rem 3rem;
+  }
+
+  .cover {
+    padding: 2rem 0 2.5rem;
+  }
+
+  .cover h1 {
+    font-size: 1.8rem;
+  }
+
+  .cover .subtitle {
+    font-size: 1rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  h3 {
+    font-size: 1.15rem;
+  }
+
+  .step {
+    padding: 1.25rem;
+  }
+
+  .chapter-nav {
+    flex-direction: column;
+  }
+
+  .chapter-nav a {
+    min-width: auto;
+  }
+}
+
+/* ===== 选中文字的颜色 ===== */
+::selection {
+  background: #ffe9b8;
+  color: #1a1a1a;
+}

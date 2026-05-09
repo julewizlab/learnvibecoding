@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 6 章 · 接下来你能做什么 — 小白也能做网页</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- 顶部进度条 -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- 顶部导航 -->
+  <nav class="top-nav">
+    <span class="series-title">📘 小白也能做网页</span>
+    <span class="chapter-tag">第 6 章</span>
+  </nav>
+
+  <main class="container">
+
+    <!-- 章节封面 -->
+    <header class="cover">
+      <span class="chapter-num">CHAPTER 06</span>
+      <h1>接下来你能做什么</h1>
+      <p class="subtitle">恭喜你走完整套教程。这一章很短，<strong>不教新东西</strong>，只想跟你聊：<em>从这里开始，你能去哪里？</em></p>
+      <div class="meta">
+        <span class="meta-item">⏱️ 预计 5 分钟</span>
+        <span class="meta-item">🎯 难度 ☆☆☆☆☆</span>
+        <span class="meta-item">🌱 一个新开始</span>
+      </div>
+    </header>
+
+    <!-- ============ 你已经掌握了什么 ============ -->
+    <h2>先看看你已经掌握了什么</h2>
+
+    <p>很多人不知道，你刚才走完的这套教程，已经让你掌握了 <strong>2025 年最有价值的一项技能</strong>——<em>用自然语言驱动 AI 帮你做事</em>。</p>
+
+    <p>具体来说，你现在会：</p>
+
+    <ul>
+      <li>✅ <strong>装一个 AI 编程工具</strong>，并能让它说中文</li>
+      <li>✅ <strong>提需求</strong>——把你想要的东西用清晰的中文描述给 AI</li>
+      <li>✅ <strong>看效果 → 提修改</strong>——形成"<em>试错循环</em>"</li>
+      <li>✅ <strong>遇到报错不慌</strong>——用万能话术让 AI 帮你修</li>
+      <li>✅ <strong>做出真实的成品</strong>——一个能拿出去给人看的网页</li>
+    </ul>
+
+    <div class="callout success">
+      <div class="callout-title">🎯 这些技能不只用于做网页</div>
+      <p>同样的方法可以用来：</p>
+      <ul>
+        <li>让 AI 帮你写 Excel 公式、做数据分析</li>
+        <li>让 AI 帮你写小工具（自动整理文件、批量改名等）</li>
+        <li>让 AI 帮你做小游戏（贪吃蛇、扫雷、记忆翻牌）</li>
+        <li>让 AI 帮你做手机 App（虽然更难一点，但本质相同）</li>
+      </ul>
+      <p><strong>"让 AI 帮你做"这个能力一旦点亮，可以用一辈子。</strong></p>
+    </div>
+
+    <!-- ============ 推荐 5 个下一个项目 ============ -->
+    <h2>5 个可以马上动手的小项目</h2>
+
+    <p>趁热打铁。下面 5 个项目<strong>都用同样的方法做</strong>——打开 Cursor，建文件夹，用 Agent 模式跟 AI 说，让它帮你做。每个 1~3 小时就能做完。</p>
+
+    <h3>🎂 项目 1：给朋友的电子贺卡</h3>
+    <p>做一个全屏网页，上面有动画、文字、可能还有音乐。生日、节日、表白都能用。</p>
+    <div class="prompt-box">
+请帮我做一个生日贺卡网页：
+
+- 全屏黑色背景，慢慢出现彩色烟花动画
+- 屏幕中央用大字显示"[朋友的名字]，生日快乐！"
+- 下面一段我写的祝福语：[你的祝福]
+- 鼠标点击屏幕任意位置，会再放一次烟花
+- 整个文件叫 birthday.html，所有效果放一个 HTML 文件里
+    </div>
+
+    <h3>📝 项目 2：单页简历</h3>
+    <p>把你的简历做成一个单页网页，比 PDF 简历有意思 100 倍。投实习、找工作、约 mentor 都能发。</p>
+    <div class="prompt-box">
+请帮我做一份单页网页简历，要求：
+
+- 顶部：姓名、职业方向、一句话个人定位
+- 教育经历区块
+- 工作/项目经历区块（每段经历用一个卡片）
+- 技能区块（用进度条或标签的形式）
+- 联系方式
+- 风格：极简，黑白灰为主，少量点缀色
+- 适合打印（A4 纸）
+
+文件叫 resume.html，所有内容放在一个 HTML 文件里。
+    </div>
+
+    <h3>🎮 项目 3：超简单的小游戏</h3>
+    <p>选一个最经典的：<strong>2048</strong>、<strong>俄罗斯方块</strong>、<strong>贪吃蛇</strong>、<strong>翻牌记忆游戏</strong>。AI 都能直接做出来。</p>
+    <div class="prompt-box">
+请帮我做一个网页版的 2048 小游戏，要求：
+
+- 4×4 的方格游戏
+- 用方向键控制
+- 显示当前分数和最高分
+- 失败时弹出"游戏结束"和重新开始按钮
+- 风格简洁，类似原版的配色
+- 整个游戏放在一个 HTML 文件里
+    </div>
+
+    <h3>🛠️ 项目 4：实用小工具</h3>
+    <p>做一个解决你日常问题的小工具。比如：</p>
+    <ul>
+      <li><strong>BMI 计算器</strong>——输身高体重，告诉你健康状态</li>
+      <li><strong>番茄钟</strong>——25 分钟工作 + 5 分钟休息的计时器</li>
+      <li><strong>每日签到打卡</strong>——记录连续打卡天数</li>
+      <li><strong>颜色取色卡</strong>——挑选并保存喜欢的颜色</li>
+      <li><strong>密码生成器</strong>——一键生成强密码</li>
+    </ul>
+    <p>提需求方法：把你想做的工具<strong>一句话描述</strong>，让 AI 给你做出来。</p>
+
+    <h3>📚 项目 5：主题学习站</h3>
+    <p>挑一个你最近在学的东西（日语五十音、CSS 颜色名、菜谱、健身动作），做一个学习展示页。<strong>边做边学，知识印象更深</strong>。</p>
+    <div class="prompt-box">
+请帮我做一个学习日语五十音的网页，要求：
+
+- 把所有 50 个假名做成卡片，5×10 排列
+- 每个卡片显示一个假名 + 罗马音
+- 鼠标悬停时卡片翻转，显示对应的发音示例词
+- 顶部有个切换按钮，可以在"平假名"和"片假名"之间切换
+- 风格：日系简约，配色温柔
+- 一个 HTML 文件搞定
+    </div>
+
+    <div class="callout tip">
+      <div class="callout-title">💡 选哪个？看心情</div>
+      <p>5 个项目<strong>没有难度梯度</strong>，挑你最想做的就行。<em>"想做"的动力，远比"难度合适"重要</em>。</p>
+    </div>
+
+    <!-- ============ 持续学习 ============ -->
+    <h2>怎么继续学下去？</h2>
+
+    <p>"<em>学下去</em>"这件事，分两条路。</p>
+
+    <h3>路 1：广度——做更多种类的东西</h3>
+    <p>多用 AI 做不同类型的项目，<strong>每做一个就掌握一些新词汇、新模式</strong>。半年后你会发现自己:</p>
+    <ul>
+      <li>提需求越来越清晰</li>
+      <li>能看懂 AI 写的代码大概在做什么</li>
+      <li>遇到报错时有"<em>套路</em>"可循</li>
+      <li>想要做啥就能做出啥</li>
+    </ul>
+    <p>这条路<strong>不需要刻意学习</strong>，只需要<em>不停地做</em>。</p>
+
+    <h3>路 2：深度——理解原理</h3>
+    <p>如果你想搞清楚 AI 写出来的东西到底怎么运作的，可以从这些地方开始：</p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>资源</th>
+          <th>适合谁</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>MDN Web 文档</strong>（中文）</td>
+          <td>想真正理解 HTML/CSS/JS 的人，最权威</td>
+        </tr>
+        <tr>
+          <td><strong>菜鸟教程</strong></td>
+          <td>纯小白，喜欢边看边照抄学</td>
+        </tr>
+        <tr>
+          <td><strong>B 站 / 油管搜"零基础前端"</strong></td>
+          <td>喜欢看视频学的人，免费内容很多</td>
+        </tr>
+        <tr>
+          <td><strong>《图解 HTTP》《CSS 揭秘》</strong></td>
+          <td>愿意系统读书的人</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout warning">
+      <div class="callout-title">⚠️ 一个反直觉的建议</div>
+      <p>如果你的目标只是<strong>"能做出想要的东西"</strong>，<em>不一定要走路 2</em>。</p>
+      <p>很多人跌倒在"<em>得先把基础打好</em>"——花 3 个月学语法、考各种证书，结果<strong>什么也没做出来</strong>。</p>
+      <p>路 1（多做项目）才是<em>真正让人坚持下去的路</em>。<strong>边做边学，做着做着就懂了</strong>。</p>
+    </div>
+
+    <!-- ============ 一些经验之谈 ============ -->
+    <h2>一些经验之谈</h2>
+
+    <h3>跟 AI 合作的心法</h3>
+    <ul>
+      <li>📌 <strong>把它当实习生，不是当神</strong>——它会出错，需要你监督和调教</li>
+      <li>📌 <strong>需求越具体，结果越准确</strong>——花 1 分钟想清楚需求，省 10 分钟改</li>
+      <li>📌 <strong>不满意就直接说</strong>——不用客气，反复要求是常态</li>
+      <li>📌 <strong>看不懂就问"为什么"</strong>——AI 是最有耐心的老师</li>
+      <li>📌 <strong>别担心"问的傻"</strong>——AI 不会笑你，问得越多学得越快</li>
+    </ul>
+
+    <h3>避坑提示</h3>
+    <ul>
+      <li>❌ 不要试图<strong>一次让 AI 做完所有事</strong>——拆成小步骤</li>
+      <li>❌ 不要<strong>盲目相信 AI 的代码</strong>——有时候它会一本正经胡说，自己看效果</li>
+      <li>❌ 不要<strong>反复"再优化一下"</strong>——容易越改越乱，要明确说改什么</li>
+      <li>❌ 不要<strong>怕花钱</strong>——免费版做完这套教程没问题，但真要做大项目，订阅 Cursor Pro（每月 $20）值得</li>
+    </ul>
+
+    <h3>什么时候你会"卡死"？怎么破？</h3>
+    <p>所有学新东西的人都会经历"<strong>卡死期</strong>"——做了一个月，发现进步停滞、什么都做不出来、想放弃。</p>
+
+    <div class="callout tip">
+      <div class="callout-title">💡 卡死期破解三招</div>
+      <ol>
+        <li><strong>降低难度</strong>——回头做最简单的项目，找回手感</li>
+        <li><strong>换个方向</strong>——网页做腻了，换做小游戏；游戏做腻了，换做工具</li>
+        <li><strong>找人交流</strong>——把作品发到小红书、X、推特，<em>有人看就有动力</em></li>
+      </ol>
+    </div>
+
+    <!-- ============ 写给你 ============ -->
+    <h2>最后，几句话给你</h2>
+
+    <p>2024 年之前，"<em>做一个网页</em>"对普通人是高门槛的事。<strong>你现在做到的，是 1 年前还不可能轻易做到的事</strong>。</p>
+
+    <p>这套教程不长，5 个章节。但它教会你的<strong>不是"技术"</strong>，而是<strong>一种新的能力</strong>——</p>
+
+    <div class="callout success">
+      <div class="callout-title">✨ 你学会的真正东西</div>
+      <p><strong>把脑子里的想法 → 用语言描述清楚 → 让 AI 帮你实现 → 看到结果 → 改进。</strong></p>
+      <p>这个循环可以用来做任何事。<em>从今天起，"我不会"不再是借口</em>——你只需要找到对应的 AI，然后把这套循环用起来。</p>
+    </div>
+
+    <p>欢迎你成为<strong>会用 AI 创造东西的人</strong>。</p>
+
+    <p style="margin-top:3rem; text-align:center; color:#888; font-style:normal;">
+      ✦
+    </p>
+
+    <p style="margin-top:2rem; text-align:center;">
+      <em>祝你接下来做出 100 个有意思的小东西。</em>
+    </p>
+
+    <!-- ============ 章末导航 ============ -->
+    <nav class="chapter-nav">
+      <a href="第5章-发布网页.html">
+        <div class="nav-label">← 上一章</div>
+        <div class="nav-title">第 5 章 · 把网页发给朋友看</div>
+      </a>
+      <a href="index.html" class="next">
+        <div class="nav-label">回到</div>
+        <div class="nav-title">📘 教程目录</div>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- 顶部进度条逻辑 -->
+  <script>
+    const progressBar = document.getElementById('progressBar');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      progressBar.style.width = progress + '%';
+    });
+  </script>
+
+</body>
+</html>

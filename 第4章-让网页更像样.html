@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 4 章 · 让网页变得更像样 — 小白也能做网页</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- 顶部进度条 -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- 顶部导航 -->
+  <nav class="top-nav">
+    <span class="series-title">📘 小白也能做网页</span>
+    <span class="chapter-tag">第 4 章</span>
+  </nav>
+
+  <main class="container">
+
+    <!-- 章节封面 -->
+    <header class="cover">
+      <span class="chapter-num">CHAPTER 04</span>
+      <h1>让网页变得更像样</h1>
+      <p class="subtitle">这一章我们把那个"白底黑字"的简陋网页，<strong>升级成一个真正能拿出去给朋友看的个人主页</strong>。头像、自我介绍、内容卡片、联系方式，一样不少。</p>
+      <div class="meta">
+        <span class="meta-item">⏱️ 预计 30 分钟</span>
+        <span class="meta-item">🎯 难度 ★★★☆☆</span>
+        <span class="meta-item">🎨 出成品</span>
+      </div>
+    </header>
+
+    <!-- ============ 这一章你要做什么 ============ -->
+    <h2>这一章你会做出什么</h2>
+
+    <p>到这一章结束时，你的网页会长成这样：</p>
+
+    <div class="screenshot-placeholder">
+      <div class="icon">🖼️</div>
+      <div class="label">[ 截图位 · 4-01 ]</div>
+      <div class="desc">最终成品个人主页效果图：顶部头像和名字、中间 3 个内容卡片、底部联系方式、整体配色温暖统一</div>
+    </div>
+
+    <p>具体会有这些区块：</p>
+    <ol>
+      <li>🎯 <strong>顶部区</strong>：头像 + 名字 + 一句话自我介绍</li>
+      <li>📝 <strong>关于我</strong>：写几句话介绍自己</li>
+      <li>💎 <strong>3 个内容卡片</strong>：我喜欢的、我在做的、想认识的人</li>
+      <li>📮 <strong>联系方式</strong>：邮箱、微信号或社交账号</li>
+      <li>📱 <strong>手机适配</strong>：用手机看也好看</li>
+    </ol>
+
+    <div class="callout info">
+      <div class="callout-title">📌 这一章的方法论</div>
+      <p>跟前面一样：<strong>每加一个区块，都是一次"提需求 → AI 写 → 看效果"的循环</strong>。</p>
+      <p>但这一章我们会做<em>一件新事情</em>——<strong>整体重做</strong>。第 2 章那个简陋的 index.html 已经撑不起这么多功能了，我们让 AI 重新写一份更好的。</p>
+    </div>
+
+    <!-- ============ 步骤 1：让 AI 重新设计 ============ -->
+    <h2>第 1 步：让 AI 重新设计整体结构</h2>
+
+    <p>打开 Cursor，确认你的 my-first-website 文件夹是打开状态，AI 对话面板是 <span class="term"><span class="en">Agent</span></span> 模式。</p>
+
+    <div class="step">
+      <span class="step-num">1.1</span>
+      <h4>把这段需求发给 AI</h4>
+      <div class="prompt-box">
+请帮我重新设计 index.html，做一个个人主页。原来的内容可以全部覆盖。
+
+要求：
+
+【整体风格】
+- 现代、简洁、温暖的风格
+- 整体居中显示，最大宽度不要太宽（像看长文章一样）
+- 在手机上打开也要好看
+
+【需要的区块，从上到下】
+1. 顶部：一个圆形头像（先用占位图）+ 我的名字"[换成你的名字]"+ 一句话自我介绍"[换成你的一句话]"
+2. 关于我：一段 2~3 句的自我介绍
+3. 三个并排的卡片：分别是"我喜欢的"、"我在做的"、"想认识的人"
+4. 底部：联系方式（邮箱、微信号）
+
+【配色】
+- 背景：温暖的米白色
+- 主色调：温暖的橙色或珊瑚色
+- 文字：深灰色，不要纯黑
+
+请直接修改 index.html 文件。所有 CSS 样式请放在同一个 HTML 文件里（用 style 标签），不要建额外的 CSS 文件。
+      </div>
+      <p><strong>把 [换成你的名字] 和 [换成你的一句话] 改成你自己的</strong>，然后发送。</p>
+      <div class="callout tip">
+        <div class="callout-title">💡 一句话自我介绍举例</div>
+        <ul>
+          <li>"<em>一个正在学做网页的小白</em>"</li>
+          <li>"<em>喜欢看电影、喝咖啡、瞎折腾的人</em>"</li>
+          <li>"<em>设计师，也是养猫的人</em>"</li>
+          <li>"<em>大学生，在学日语和编程</em>"</li>
+        </ul>
+        <p>不用憋一个完美的——<em>差不多就行</em>，后面想改随时改。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">1.2</span>
+      <h4>等 AI 写完，点接受</h4>
+      <p>这次 AI 会写很多代码，可能要等 30~60 秒。<strong>耐心等</strong>，不要在等待时刷屏发别的消息。</p>
+      <p>写完之后，记得点"<strong>接受</strong>"按钮（Accept）。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">1.3</span>
+      <h4>刷新浏览器看效果</h4>
+      <p>切到浏览器，刷新（<span class="term"><span class="en">F5</span></span> 或 <span class="term"><span class="en">Cmd+R</span></span>）。</p>
+      <p>你应该能看到一个<strong>有头像（占位图）、有名字、有自我介绍、有 3 个卡片、有联系方式</strong>的网页。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 4-02 ]</div>
+        <div class="desc">第 1 步完成后的网页效果，整体结构已经搭起来，但内容还是占位文字</div>
+      </div>
+    </div>
+
+    <div class="callout warning">
+      <div class="callout-title">⚠️ 如果效果不满意</div>
+      <p>如果 AI 写出来的样子和你想的差很多，<em>不要慌</em>。直接告诉它具体哪里不对：</p>
+      <ul>
+        <li>"<em>头像太小了，再大一点</em>"</li>
+        <li>"<em>3 个卡片太宽了，让卡片小一点</em>"</li>
+        <li>"<em>橙色太亮了，换成柔和一点的颜色</em>"</li>
+      </ul>
+      <p>一次提一两个，让 AI 慢慢调。</p>
+    </div>
+
+    <!-- ============ 步骤 2：换上真头像 ============ -->
+    <h2>第 2 步：换上你自己的头像</h2>
+
+    <p>占位图很丑，我们换成你自己的照片。</p>
+
+    <div class="step">
+      <span class="step-num">2.1</span>
+      <h4>找一张你的头像图片</h4>
+      <p>从手机里挑一张你喜欢的自拍，或者随便一张你的照片。<strong>正方形或接近正方形的最好</strong>，因为头像通常是圆的。</p>
+      <p>把这张图<strong>发到电脑</strong>（用微信文件传输助手最方便）。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">2.2</span>
+      <h4>把图片放到项目文件夹</h4>
+      <p>打开你的桌面 my-first-website 文件夹，把刚才的头像图片<strong>复制进去</strong>。</p>
+      <p>把它<strong>改个简单的英文名</strong>，比如 <span class="term"><span class="en">avatar.jpg</span></span>（如果原文件是 .png 就叫 <span class="term"><span class="en">avatar.png</span></span>）。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 4-03 ]</div>
+        <div class="desc">my-first-website 文件夹中除了 index.html 还多了一个 avatar.jpg 图片文件</div>
+      </div>
+      <div class="callout warning">
+        <div class="callout-title">⚠️ 一定要注意文件名后缀</div>
+        <p>常见的图片格式有 <span class="term"><span class="en">.jpg</span></span>、<span class="term"><span class="en">.png</span></span>、<span class="term"><span class="en">.jpeg</span></span>、<span class="term"><span class="en">.webp</span></span>。<strong>把后缀名告诉 AI</strong>，否则它会猜错。</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">2.3</span>
+      <h4>让 AI 把头像换成真的</h4>
+      <p>在 Cursor 对话框发：</p>
+      <div class="prompt-box">
+我已经把头像图片放到了文件夹里，文件名叫 avatar.jpg（如果你的是 png 就改成 avatar.png）。
+
+请把网页顶部的头像占位图换成这张真实的图片，保持原来的圆形效果。
+      </div>
+      <p>AI 改完，刷新浏览器，<strong>你的脸就出现在网页上了</strong>。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 4-04 ]</div>
+        <div class="desc">网页顶部的占位图变成真实的圆形头像</div>
+      </div>
+    </div>
+
+    <!-- ============ 步骤 3：填真实内容到卡片 ============ -->
+    <h2>第 3 步：填上真实的内容</h2>
+
+    <p>现在 3 个卡片里都是 AI 编的占位内容。我们把它们换成<strong>真正属于你的内容</strong>。</p>
+
+    <h3>先想想要写什么</h3>
+    <p>不用憋大段，每个卡片<strong>3~5 句话就够</strong>。这里给你一些参考：</p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>卡片</th>
+          <th>可以写什么</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>我喜欢的</strong></td>
+          <td>音乐、电影、书、美食、运动、动漫、宠物……举 3 个最爱即可</td>
+        </tr>
+        <tr>
+          <td><strong>我在做的</strong></td>
+          <td>工作、学的东西、最近的项目、一个小习惯……</td>
+        </tr>
+        <tr>
+          <td><strong>想认识的人</strong></td>
+          <td>同好、行业朋友、可以一起做某件事的伙伴……</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="step">
+      <span class="step-num">3.1</span>
+      <h4>把内容写下来发给 AI</h4>
+      <p>下面是个填空模板。<strong>把方括号换成你自己的内容</strong>，整段发给 AI：</p>
+      <div class="prompt-box">
+请把 3 个卡片里的占位文字换成下面的真实内容：
+
+【我喜欢的】
+[在这里写你喜欢的东西，比如：周杰伦的歌、宫崎骏的动画、做菜、看球……]
+
+【我在做的】
+[在这里写你在做的事，比如：在一家咖啡店打工 / 自学日语 / 准备考研 / 带娃……]
+
+【想认识的人】
+[在这里写你想认识的人，比如：同样在自学编程的朋友 / 杭州的咖啡爱好者 / 喜欢户外的人……]
+
+【关于我】
+[把"关于我"那段也改一下，写一段 2~3 句的自我介绍]
+
+【一句话介绍】
+[顶部的一句话也改一下：____]
+
+请直接修改 index.html。
+      </div>
+      <p>AI 改完，刷新浏览器，<strong>整个网页都"变成你的"了</strong>。</p>
+    </div>
+
+    <div class="callout success">
+      <div class="callout-title">🎉 这就是真正的"你的网页"了</div>
+      <p>看一眼浏览器里的网页——<em>头像是你的、名字是你的、内容是你的</em>。这是真正<strong>独一无二</strong>的网页，世界上找不到第二份一样的。</p>
+    </div>
+
+    <!-- ============ 步骤 4：联系方式 ============ -->
+    <h2>第 4 步：完善联系方式</h2>
+
+    <p>底部联系方式区域的 AI 占位内容也要换成你真实的。<strong>但这里有几个安全提醒</strong>。</p>
+
+    <div class="callout danger">
+      <div class="callout-title">🚨 重要：保护你的个人信息</div>
+      <p>网页是<strong>谁都能看到</strong>的（如果你以后部署到网上的话）。所以：</p>
+      <ul>
+        <li>❌ <strong>不要写真实姓名 + 真实手机号</strong>这种敏感组合</li>
+        <li>❌ <strong>不要写身份证号、银行卡号、家庭住址</strong></li>
+        <li>✅ 邮箱可以放，但建议是<em>专门用来对外联系的邮箱</em>，不是你的主邮箱</li>
+        <li>✅ 微信号、社交账号可以放，但要做好"<em>陌生人加好友</em>"的心理准备</li>
+      </ul>
+      <p>这一章我们只是在自己电脑上看，没问题。但<strong>等到第 5 章发给别人之前</strong>，请再回来检查一遍这些信息。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">4.1</span>
+      <h4>跟 AI 说你的联系方式</h4>
+      <div class="prompt-box">
+请把底部的联系方式改成下面这些：
+
+- 邮箱：[你的邮箱]
+- 微信号：[你的微信号，不想放就删掉这一行]
+- 小红书 / 抖音 / 微博：[你的账号，不想放就删掉]
+
+样式要求：
+- 用图标 + 文字的形式，不要纯文字
+- 邮箱可以点击直接打开邮件
+- 整体居中显示
+      </div>
+      <p>这里可以放<strong>你愿意公开的任意联系方式</strong>。不想放的就让 AI 删掉。</p>
+    </div>
+
+    <!-- ============ 步骤 5：手机上看 ============ -->
+    <h2>第 5 步：在手机上看一眼</h2>
+
+    <p>现在你的网页在电脑上看是没问题的。但<em>大多数人会用手机看你的网页</em>，所以我们要确认手机上也好看。</p>
+
+    <h3>方法 A：用浏览器的"手机预览"</h3>
+
+    <div class="step">
+      <span class="step-num">A.1</span>
+      <h4>在浏览器里打开开发者工具</h4>
+      <p>在你的网页页面上：</p>
+      <ul>
+        <li>Mac：按 <span class="term"><span class="en">Cmd</span></span> + <span class="term"><span class="en">Option</span></span> + <span class="term"><span class="en">I</span></span></li>
+        <li>Windows：按 <span class="term"><span class="en">F12</span></span></li>
+      </ul>
+      <p>右边或下面会弹出一个"<em>开发者工具</em>"窗口，看起来很复杂——<strong>不要害怕，我们只用一个功能</strong>。</p>
+    </div>
+
+    <div class="step">
+      <span class="step-num">A.2</span>
+      <h4>点"切换设备工具栏"图标</h4>
+      <p>开发者工具的左上角，有一个长得像<strong>"手机和平板"</strong>的小图标，<strong>点它</strong>。</p>
+      <p>这时整个网页会缩小到手机屏幕宽度，<strong>就是用手机看的样子</strong>。</p>
+      <div class="screenshot-placeholder">
+        <div class="icon">🖼️</div>
+        <div class="label">[ 截图位 · 4-05 ]</div>
+        <div class="desc">浏览器开发者工具，标注左上角的"切换设备工具栏"图标，右侧显示手机预览效果</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <span class="step-num">A.3</span>
+      <h4>检查并让 AI 修复</h4>
+      <p>在手机预览下，看看有没有这些问题：</p>
+      <ul>
+        <li>3 个卡片是<strong>挤在一行</strong>了，太窄看不清？</li>
+        <li>头像是不是太大或太小？</li>
+        <li>文字是不是顶到了屏幕边缘？</li>
+        <li>底部联系方式是不是排版乱了？</li>
+      </ul>
+      <p>如果有问题，发给 AI：</p>
+      <div class="prompt-box">
+我用手机宽度预览了这个网页，有这些问题：
+
+[列出你看到的问题，比如"3 个卡片在手机上还是横着排的，太窄看不清。希望在手机上变成上下排列"]
+
+请修改 CSS，让网页在手机上也好看。手机宽度大概是 375 像素左右。
+      </div>
+    </div>
+
+    <h3>方法 B：用真手机看（推荐）</h3>
+    <p>这个方法更直观——<strong>把 HTML 文件传到手机上打开</strong>。</p>
+
+    <div class="step">
+      <span class="step-num">B.1</span>
+      <h4>把整个文件夹打包传到手机</h4>
+      <p>用<strong>微信文件传输助手</strong>是最简单的：</p>
+      <ol>
+        <li>右键 my-first-website 文件夹 → "<strong>压缩</strong>"</li>
+        <li>得到一个 .zip 文件</li>
+        <li>电脑微信打开"文件传输助手"，把 .zip 传到自己手机</li>
+        <li>手机上下载这个 .zip 并解压（用"<strong>ES 文件浏览器</strong>"或自带的文件管理器）</li>
+        <li>找到里面的 index.html，<strong>用浏览器打开</strong></li>
+      </ol>
+      <div class="callout tip">
+        <div class="callout-title">💡 手机看不开 HTML 怎么办</div>
+        <p>iPhone 用户用 <strong>Safari</strong> 打开，安卓用户用 <strong>Chrome</strong> 或<strong>夸克</strong>。如果点击文件没反应，<em>长按文件 → 选择"用浏览器打开"</em>。</p>
+      </div>
+    </div>
+
+    <!-- ============ 步骤 6：让它更好看 ============ -->
+    <h2>第 6 步：让它更好看（自由发挥）</h2>
+
+    <p>到这里基本结构都有了。剩下的就是<strong>慢慢打磨</strong>，让它更接近你心目中的样子。</p>
+
+    <p>下面是一些常用的"美化指令"，<em>挑你想做的发给 AI</em>：</p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>想要的效果</th>
+          <th>话术参考</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>头像加阴影</td>
+          <td>"给头像加一圈柔和的阴影，让它有立体感"</td>
+        </tr>
+        <tr>
+          <td>卡片有立体感</td>
+          <td>"3 个卡片加上轻微的阴影，鼠标悬停时上浮一点点"</td>
+        </tr>
+        <tr>
+          <td>加入场动画</td>
+          <td>"页面打开时，让所有内容从下往上淡入出现，慢一点"</td>
+        </tr>
+        <tr>
+          <td>加渐变背景</td>
+          <td>"把背景换成淡淡的渐变色，从米白到淡橙"</td>
+        </tr>
+        <tr>
+          <td>加 emoji 装饰</td>
+          <td>"在每个卡片标题前加一个合适的 emoji"</td>
+        </tr>
+        <tr>
+          <td>换字体</td>
+          <td>"用一个圆润、有亲和力的中文字体"</td>
+        </tr>
+        <tr>
+          <td>加顶部装饰</td>
+          <td>"页面顶部加一条彩色的细线作为装饰"</td>
+        </tr>
+        <tr>
+          <td>加底部签名</td>
+          <td>"页面最底部加一行小字：'用 ❤️ 制作 · 2025'"</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout warning">
+      <div class="callout-title">⚠️ 美化的两个原则</div>
+      <ul>
+        <li>📌 <strong>一次只改一个地方</strong>——改完看效果，满意再继续。一次改 5 个地方容易出问题且不知道哪个出了问题。</li>
+        <li>📌 <strong>不喜欢就还原</strong>——直接说"<em>把刚才那个改动撤销掉，恢复到之前的样子</em>"。</li>
+      </ul>
+    </div>
+
+    <!-- ============ 检查点 ============ -->
+    <h2>✅ 检查点</h2>
+
+    <p>这一章是大章，请确认你完成了：</p>
+
+    <ul style="list-style:none; margin-left:0;">
+      <li>☐ 网页有头像（你的真实照片，不是占位图）</li>
+      <li>☐ 网页有名字和一句话介绍</li>
+      <li>☐ 有 3 个内容卡片，写的都是你自己的真实内容</li>
+      <li>☐ 有联系方式（邮箱或社交账号）</li>
+      <li>☐ 在浏览器手机预览下，网页看起来也是合理的</li>
+      <li>☐ 自己加了至少一个"美化"调整</li>
+    </ul>
+
+    <p>都打勾？<strong>恭喜你做出了第一个完整的个人主页</strong>。这已经是<em>真实可拿出去的成品</em>了。</p>
+
+    <p>下一章我们聊一个简单的问题：<strong>怎么把这个网页发给朋友看</strong>？</p>
+
+    <!-- ============ 卡住了怎么办 ============ -->
+    <div class="help-box">
+      <h3>🆘 卡住了怎么办</h3>
+
+      <h4>问题 1：AI 写的页面跟我想的不一样，越改越乱</h4>
+      <p>这种情况建议<strong>从头来</strong>。在 Cursor 里：</p>
+      <ol>
+        <li>开一个<strong>新对话</strong>（点 + 号）</li>
+        <li>把第 1 步的需求重新发一遍</li>
+        <li>让 AI 完全重写 index.html</li>
+      </ol>
+
+      <h4>问题 2：图片放进去了，但网页上还是看不到</h4>
+      <p>很可能是文件名拼写不对。检查：</p>
+      <ul>
+        <li>文件夹里图片<strong>实际叫什么名字</strong>（包括大小写、后缀）</li>
+        <li>这个名字和<em>你告诉 AI 的名字</em>一模一样吗？</li>
+      </ul>
+      <p>把<strong>真实文件名</strong>告诉 AI 让它改：</p>
+      <div class="prompt-box">
+我的图片真实文件名是 [真实的文件名]，请把网页里引用的图片名改成这个。
+      </div>
+
+      <h4>问题 3：网页在手机上很丑（卡片挤成一团 / 文字溢出）</h4>
+      <p>把第 5 步 A.3 的话术发给 AI 就行。也可以直接说：</p>
+      <div class="prompt-box">
+请优化网页的手机端显示效果。具体要求：
+- 当屏幕宽度小于 600 像素时，3 个卡片改成上下垂直排列
+- 头像缩小一点
+- 文字两侧留出 20 像素的空白
+      </div>
+
+      <h4>问题 4：AI 改着改着把内容改丢了 / 把我之前的设置忘了</h4>
+      <p>AI 偶尔会"<em>忘事</em>"。两种办法：</p>
+      <ol>
+        <li><strong>开新对话</strong>，把<strong>当前的 index.html 全文复制粘贴</strong>给 AI，告诉它"这是我现在的代码，请基于此修改"</li>
+        <li>每次让 AI 改之前，强调"<em>不要改动其他部分，只修改 X 区块</em>"</li>
+      </ol>
+
+      <h4>问题 5：我想要某种风格但说不清</h4>
+      <p>给 AI 看<strong>参考图</strong>是最有效的方式：</p>
+      <ol>
+        <li>在网上找一张你喜欢的网页设计截图</li>
+        <li>把图片拖进 Cursor 对话框（或点 📎 上传）</li>
+        <li>说"<em>请参考这张图的风格调整我的网页</em>"</li>
+      </ol>
+
+      <h4>问题 6：调出来的颜色不好看</h4>
+      <p>不会调色没关系，<strong>用形容词描述</strong>：</p>
+      <ul>
+        <li>"<em>温暖的、像夕阳的橙色</em>"</li>
+        <li>"<em>森林绿，深沉一点</em>"</li>
+        <li>"<em>奶油色，米黄那种</em>"</li>
+        <li>"<em>莫兰迪色系，柔和不刺眼</em>"</li>
+      </ul>
+      <p>AI 在颜色这块经验丰富，能听懂这种描述。</p>
+    </div>
+
+    <!-- ============ 章末导航 ============ -->
+    <nav class="chapter-nav">
+      <a href="第3章-看懂报错.html">
+        <div class="nav-label">← 上一章</div>
+        <div class="nav-title">第 3 章 · 看懂"红字"</div>
+      </a>
+      <a href="第5章-发布网页.html" class="next">
+        <div class="nav-label">下一章 →</div>
+        <div class="nav-title">第 5 章 · 把网页发给朋友看</div>
+      </a>
+    </nav>
+
+  </main>
+
+  <!-- 顶部进度条逻辑 -->
+  <script>
+    const progressBar = document.getElementById('progressBar');
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      progressBar.style.width = progress + '%';
+    });
+  </script>
+
+</body>
+</html>
